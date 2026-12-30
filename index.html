@@ -1,0 +1,1102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Costeo de Recetas</title>
+  <style>
+    :root {
+      --bg: #faf7f4;
+      --surface: #ffffff;
+      --surface-alt: #f4eee8;
+      --border: #e6ddd4;
+      --text: #2d241e;
+      --muted: #786a5e;
+      --primary: #9c4a32;
+      --primary-hover: #7f3925;
+      --primary-soft: #f5e6e0;
+      --success: #2f6f4e;
+      --success-soft: #e6f4ec;
+      --warn: #a66316;
+      --warn-soft: #fdf2e3;
+      --danger: #b42318;
+      --danger-soft: #feeceb;
+      --shadow: 0 2px 10px rgba(45, 36, 30, 0.06);
+      --radius: 12px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+      min-height: 100vh;
+    }
+
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.03);
+    }
+
+    .header-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .brand-logo {
+      width: 38px; height: 38px; border-radius: 10px;
+      object-fit: cover; display: block;
+    }
+    .brand h1 { font-size: 18px; font-weight: 700; letter-spacing: -0.02em; }
+    .brand span { display: block; font-size: 12px; color: var(--muted); }
+
+    .nav-tabs {
+      display: flex; background: var(--surface-alt);
+      padding: 4px; border-radius: 10px; gap: 4px;
+    }
+    .tab-btn {
+      border: none; background: transparent; color: var(--muted);
+      font-weight: 600; font-size: 13px; padding: 8px 14px;
+      border-radius: 8px; cursor: pointer; transition: all 0.15s ease;
+    }
+    .tab-btn:hover { color: var(--text); }
+    .tab-btn.active { background: var(--surface); color: var(--primary); box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+
+    .header-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+
+    .btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      border: 1px solid var(--border); background: var(--surface); color: var(--text);
+      font-size: 13px; font-weight: 600; padding: 8px 12px; border-radius: 8px; cursor: pointer;
+    }
+    .btn:hover { background: var(--surface-alt); }
+    .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .btn-primary:hover { background: var(--primary-hover); }
+    .btn-danger { color: var(--danger); border-color: #f3c4c0; background: var(--danger-soft); }
+    .btn-sm { padding: 5px 10px; font-size: 12px; }
+    .btn-unsaved { position: relative; }
+    .btn-unsaved::after {
+      content: ""; position: absolute; top: -3px; right: -3px;
+      width: 10px; height: 10px; border-radius: 50%; background: #e07b19; border: 2px solid #fff;
+    }
+
+    main { max-width: 1240px; margin: 0 auto; padding: 20px; }
+
+    .stats-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px; margin-bottom: 20px;
+    }
+    .stat-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 14px 16px; box-shadow: var(--shadow);
+    }
+    .stat-label { font-size: 12px; color: var(--muted); font-weight: 600; text-transform: uppercase; }
+    .stat-value { font-size: 22px; font-weight: 700; margin-top: 4px; }
+
+    .toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 16px; }
+    .search-box { flex: 1; min-width: 220px; max-width: 420px; }
+
+    input[type="text"], input[type="number"], select, textarea {
+      width: 100%; padding: 9px 12px; border: 1px solid var(--border);
+      border-radius: 8px; font-size: 13px; color: var(--text); background: var(--surface); outline: none;
+    }
+    input:focus, select:focus, textarea:focus { border-color: var(--primary); }
+
+    .recipe-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
+    .recipe-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 16px; box-shadow: var(--shadow); cursor: pointer;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 12px;
+    }
+    .recipe-card:hover { border-color: var(--primary); }
+    .recipe-title { font-size: 15px; font-weight: 700; margin-bottom: 4px; }
+    .recipe-meta { font-size: 12px; color: var(--muted); display: flex; gap: 8px; flex-wrap: wrap; }
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 99px; font-size: 11px; font-weight: 600; background: var(--surface-alt); color: var(--muted); }
+    .badge-warn { background: var(--warn-soft); color: var(--warn); }
+    .badge-ok { background: var(--success-soft); color: var(--success); }
+
+    .recipe-prices { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding-top: 10px; border-top: 1px dashed var(--border); }
+    .price-item small { display: block; font-size: 11px; color: var(--muted); }
+    .price-item strong { font-size: 14px; }
+    .price-item.highlight strong { color: var(--primary); }
+
+    .table-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th {
+      text-align: left; padding: 11px 12px; background: var(--surface-alt); color: var(--muted);
+      font-weight: 600; font-size: 12px; text-transform: uppercase; border-bottom: 1px solid var(--border); white-space: nowrap;
+    }
+    th.sortable { cursor: pointer; user-select: none; }
+    th.sortable:hover { color: var(--primary); }
+    th.sortable::after { content: " ↕"; opacity: 0.45; font-size: 11px; }
+    th.sortable.asc::after { content: " ↑"; opacity: 1; color: var(--primary); }
+    th.sortable.desc::after { content: " ↓"; opacity: 1; color: var(--primary); }
+    td { padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+    .num { text-align: right; font-variant-numeric: tabular-nums; }
+    .inline-input { width: 110px; text-align: right; padding: 5px 8px; }
+    .inline-input-text { width: 100%; min-width: 150px; max-width: 240px; padding: 5px 8px; font-size: 13px; }
+    .updated-cell { color: var(--muted); font-size: 12px; white-space: nowrap; }
+    .actions-cell { display: flex; gap: 6px; justify-content: flex-end; }
+
+    /* Multiselect Packaging */
+    .multiselect-wrap { position: relative; }
+    .multiselect-trigger {
+      width: 100%; text-align: left; padding: 9px 12px; border: 1px solid var(--border);
+      border-radius: 8px; background: var(--surface); font-size: 13px; cursor: pointer;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .multiselect-panel {
+      position: absolute; top: calc(100% + 4px); left: 0; right: 0; z-index: 60;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.14); padding: 10px; max-height: 260px; overflow-y: auto;
+    }
+    .multiselect-item {
+      display: flex; align-items: center; gap: 8px; padding: 6px 8px; border-radius: 6px;
+      cursor: pointer; font-size: 13px;
+    }
+    .multiselect-item:hover { background: var(--surface-alt); }
+    .multiselect-item input { width: auto; }
+    .pack-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    .pack-chip {
+      display: inline-flex; align-items: center; gap: 6px; background: var(--surface-alt);
+      border: 1px solid var(--border); border-radius: 99px; padding: 4px 10px; font-size: 12px;
+    }
+    .pack-chip input { width: 58px; padding: 2px 6px; font-size: 12px; text-align: right; }
+
+    .modal-backdrop {
+      position: fixed; inset: 0; background: rgba(30, 22, 16, 0.45);
+      display: none; align-items: center; justify-content: center; padding: 16px; z-index: 100;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: var(--surface); width: 100%; max-width: 960px; max-height: 92vh;
+      border-radius: 16px; box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+      display: flex; flex-direction: column; overflow: hidden;
+    }
+    .modal-header, .modal-footer { padding: 14px 20px; border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .modal-footer { border-bottom: none; border-top: 1px solid var(--border); background: var(--surface-alt); }
+    .modal-body { padding: 20px; overflow-y: auto; flex: 1; }
+
+    .form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-bottom: 16px; }
+    .field label { display: block; font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; margin-bottom: 4px; }
+
+    .summary-bar {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px;
+      background: var(--primary-soft); border: 1px solid #e7cbc0; border-radius: 10px; padding: 14px; margin-top: 16px;
+    }
+    .summary-item small { display: block; font-size: 11px; color: var(--muted); font-weight: 600; }
+    .summary-item strong { font-size: 18px; color: var(--primary); }
+
+    .hidden { display: none !important; }
+    .empty-state { background: var(--surface); border: 1px dashed var(--border); border-radius: var(--radius); padding: 40px 20px; text-align: center; color: var(--muted); }
+
+    #toast {
+      position: fixed; bottom: 20px; right: 20px; background: #2d241e; color: #fff;
+      padding: 10px 16px; border-radius: 10px; font-size: 13px; opacity: 0; pointer-events: none; transition: opacity 0.2s; z-index: 200;
+    }
+    #toast.show { opacity: 1; }
+    body, input, select, textarea, button, table, th, td { text-transform: lowercase; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="brand">
+      <div class="brand-icon">🍰</div>
+      <div>
+        <h1>costeo de recetas</h1>
+        <span id="fileStatusLabel">cálculo automático vinculado a insumos</span>
+      </div>
+    </div>
+
+    <div class="nav-tabs">
+      <button class="tab-btn active" data-tab="recetas">recetas</button>
+      <button class="tab-btn" data-tab="insumos">insumos</button>
+      <button class="tab-btn" data-tab="lista">lista de precios</button>
+    </div>
+
+    <div class="header-actions">
+      <button class="btn" id="btnRefresh" title="recargar datos desde datos.json">↻ recargar</button>
+      <button class="btn" id="btnImport">importar</button>
+      <input type="file" id="fileImport" accept=".json" class="hidden" />
+      <button class="btn btn-primary" id="btnExport">guardar</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="stats-grid" id="statsGrid"></div>
+
+  <section id="view-recetas">
+    <div class="toolbar">
+      <div class="search-box">
+        <input type="text" id="searchReceta" placeholder="buscar receta..." />
+      </div>
+      <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+        <select id="sortReceta" style="width:195px;">
+          <option value="default">orden: original</option>
+          <option value="nombre-asc">nombre (a → z)</option>
+          <option value="nombre-desc">nombre (z → a)</option>
+        </select>
+        <button class="btn btn-primary" id="btnNewReceta">+ nueva receta</button>
+      </div>
+    </div>
+    <div class="recipe-grid" id="recipeGrid"></div>
+  </section>
+
+  <section id="view-insumos" class="hidden">
+    <div class="toolbar">
+      <div class="search-box">
+        <input type="text" id="searchInsumo" placeholder="buscar insumo o proveedor..." />
+      </div>
+      <select id="filterCategoria" style="width:170px;">
+        <option value="todas">todas las categorías</option>
+        <option value="comestible">comestible</option>
+        <option value="papelera">papelera</option>
+      </select>
+      <label style="display:flex; align-items:center; gap:6px; font-size:13px; cursor:pointer;">
+        <input type="checkbox" id="filterZero" style="width:auto;" /> solo sin precio ($0)
+      </label>
+      <button class="btn btn-primary" id="btnNewInsumo">+ nuevo insumo</button>
+    </div>
+
+    <div class="table-card">
+      <table>
+        <thead>
+          <tr>
+            <th class="sortable" data-table="insumos" data-sort="nombre">insumo</th>
+            <th class="sortable" data-table="insumos" data-sort="categoria">categoría</th>
+            <th class="sortable" data-table="insumos" data-sort="um">um</th>
+            <th class="num sortable" data-table="insumos" data-sort="precio">precio unitario ($)</th>
+            <th class="sortable" data-table="insumos" data-sort="proveedor">proveedor</th>
+            <th class="sortable" data-table="insumos" data-sort="actualizado">actualizado</th>
+            <th class="num">acciones</th>
+          </tr>
+        </thead>
+        <tbody id="insumosBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="view-lista" class="hidden">
+    <div class="toolbar">
+      <div class="search-box">
+        <input type="text" id="searchLista" placeholder="filtrar receta en la lista..." />
+      </div>
+      <div style="display:flex; align-items:center; gap:8px; font-size:13px;">
+        <span>multiplicador global:</span>
+        <input type="number" id="globalMult" value="3" step="0.1" min="1" style="width:80px; text-align:right;" />
+        <button class="btn" id="btnApplyMult">aplicar a todas</button>
+      </div>
+    </div>
+
+    <div class="table-card">
+      <table>
+        <thead>
+          <tr>
+            <th class="sortable" data-table="lista" data-sort="nombre">receta</th>
+            <th class="num sortable" data-table="lista" data-sort="rendimiento">rend.</th>
+            <th class="num sortable" data-table="lista" data-sort="costoTotal">costo receta</th>
+            <th class="num sortable" data-table="lista" data-sort="costoUnidad">costo / unid.</th>
+            <th class="num sortable" data-table="lista" data-sort="packaging">packaging</th>
+            <th class="num sortable" data-table="lista" data-sort="multiplicador">mult.</th>
+            <th class="num sortable" data-table="lista" data-sort="precioSugerido">precio sugerido</th>
+            <th class="num sortable" data-table="lista" data-sort="margen">margen ($)</th>
+          </tr>
+        </thead>
+        <tbody id="listaBody"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<!-- MODAL RECETA -->
+<div class="modal-backdrop" id="modalReceta">
+  <div class="modal">
+    <div class="modal-header">
+      <h2 id="modalRecetaTitle" style="font-size:18px;">editar receta</h2>
+      <div style="display:flex; gap:8px;">
+        <button class="btn btn-sm" id="btnDupReceta">duplicar</button>
+        <button class="btn btn-sm btn-danger" id="btnDelReceta">eliminar</button>
+        <button class="btn btn-sm" id="btnCloseReceta">✕</button>
+      </div>
+    </div>
+    <div class="modal-body">
+      <div class="form-grid">
+        <div class="field" style="grid-column: span 2;">
+          <label>nombre de la receta</label>
+          <input type="text" id="recNombre" />
+        </div>
+        <div class="field">
+          <label>rendimiento</label>
+          <input type="number" id="recRend" step="0.5" min="0.01" />
+        </div>
+        <div class="field">
+          <label>multiplicador venta</label>
+          <input type="number" id="recMult" step="0.1" min="1" />
+        </div>
+      </div>
+
+      <!-- Multiselección Packaging (solo categoría papelera) -->
+      <div class="field" style="margin-bottom:16px;">
+        <label>packaging (multiselección · categoría papelera)</label>
+        <div class="multiselect-wrap" id="packMultiselectWrap">
+          <button type="button" class="multiselect-trigger" id="packTrigger">
+            <span id="packTriggerLabel">seleccionar cajas, pirotines, celofanes, tags...</span>
+            <span>▾</span>
+          </button>
+          <div class="multiselect-panel hidden" id="packPanel">
+            <input type="text" id="packSearch" placeholder="buscar en papelera..." style="margin-bottom:8px;" />
+            <div id="packList"></div>
+          </div>
+        </div>
+        <div class="pack-chips" id="packChips"></div>
+      </div>
+
+      <div class="table-card" style="box-shadow:none;">
+        <table>
+          <thead>
+            <tr>
+              <th>ingrediente</th>
+              <th>um</th>
+              <th class="num">cant. neta</th>
+              <th class="num">% desp.</th>
+              <th class="num">cant. bruta</th>
+              <th class="num">precio insumo</th>
+              <th class="num">subtotal</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="recIngBody"></tbody>
+        </table>
+      </div>
+
+      <div style="margin-top:10px; display:flex; gap:8px; flex-wrap:wrap;">
+        <select id="addIngSelect" style="flex:1; min-width:220px;"></select>
+        <input type="number" id="addIngCN" placeholder="cant. (ej. 0.25)" step="0.001" style="width:130px;" />
+        <button class="btn btn-primary" id="btnAddIng">+ agregar ingrediente</button>
+      </div>
+
+      <div class="summary-bar" id="recSummary"></div>
+
+      <div class="field" style="margin-top:14px;">
+        <label>notas</label>
+        <textarea id="recNotas" rows="2"></textarea>
+      </div>
+    </div>
+    <div class="modal-footer">
+      <span id="recUpdatedLabel" style="font-size:12px; color:var(--muted);"></span>
+      <div style="display:flex; gap:8px;">
+        <button class="btn" id="btnCancelReceta">cerrar</button>
+        <button class="btn btn-primary" id="btnSaveReceta">aplicar cambios</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MODAL INSUMO (NUEVO / EDITAR) -->
+<div class="modal-backdrop" id="modalInsumo">
+  <div class="modal" style="max-width:480px;">
+    <div class="modal-header">
+      <h2 id="modalInsumoTitle" style="font-size:17px;">nuevo insumo</h2>
+      <button class="btn btn-sm" id="btnCloseInsumo">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="form-grid" style="grid-template-columns:1fr 1fr;">
+        <div class="field" style="grid-column: span 2;">
+          <label>nombre</label>
+          <input type="text" id="insModalNombre" />
+        </div>
+        <div class="field">
+          <label>categoría</label>
+          <select id="insModalCategoria">
+            <option value="comestible">comestible</option>
+            <option value="papelera">papelera</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>unidad (um)</label>
+          <select id="insModalUM">
+            <option value="kg">kg</option>
+            <option value="l">l</option>
+            <option value="lt">lt</option>
+            <option value="u">u</option>
+            <option value="um">um</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>precio ($)</label>
+          <input type="number" id="insModalPrecio" step="10" min="0" value="0" />
+        </div>
+        <div class="field">
+          <label>proveedor</label>
+          <input type="text" id="insModalProv" />
+        </div>
+      </div>
+    </div>
+    <div class="modal-footer">
+      <span id="insModalIdLabel" style="font-size:12px; color:var(--muted);"></span>
+      <div style="display:flex; gap:8px;">
+        <button class="btn" id="btnCancelInsumo">cancelar</button>
+        <button class="btn btn-primary" id="btnSaveInsumoModal">aceptar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="toast"></div>
+
+<script>
+const PAPELERA_IDS = new Set(Array.from({ length: 26 }, (_, i) => `ins_${String(100 + i).padStart(3, "0")}`));
+
+let data = { version: "1.0", exportado: "", insumos: [], recetas: [] };
+let hasUnsavedChanges = false;
+let editingReceta = null;
+let editingRecetaIsNew = false;
+let editingInsumoId = null;
+let datosFileHandle = null;
+let sortState = {
+  insumos: { key: "nombre", dir: "asc" },
+  lista: { key: "nombre", dir: "asc" }
+};
+
+function compareText(a, b) {
+  return String(a || "").localeCompare(String(b || ""), "es", { sensitivity: "base" });
+}
+
+function updateSortIndicators() {
+  document.querySelectorAll("th.sortable").forEach(th => {
+    th.classList.remove("asc", "desc");
+    const tbl = th.dataset.table;
+    const key = th.dataset.sort;
+    const st = sortState[tbl];
+    if (st && st.key === key && st.dir) {
+      th.classList.add(st.dir);
+    }
+  });
+}
+
+function inferCategoria(ins) {
+  if (ins.categoria === "comestible" || ins.categoria === "papelera") return ins.categoria;
+  return PAPELERA_IDS.has(ins.id) ? "papelera" : "comestible";
+}
+
+function todayISO() { return new Date().toISOString().slice(0, 10); }
+function formatNow() { return new Date().toLocaleString("es-AR"); }
+function money(v) { return "$" + (Number(v) || 0).toLocaleString("es-AR", { minimumFractionDigits: 0, maximumFractionDigits: 2 }); }
+function numFmt(v, d = 3) { return (Number(v) || 0).toLocaleString("es-AR", { minimumFractionDigits: 0, maximumFractionDigits: d }); }
+function escapeHtml(s) { return String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+function getInsumoById(id) { return data.insumos.find(i => i.id === id) || null; }
+
+function showToast(msg) {
+  const t = document.getElementById("toast");
+  t.textContent = msg;
+  t.classList.add("show");
+  clearTimeout(showToast._timer);
+  showToast._timer = setTimeout(() => t.classList.remove("show"), 2800);
+}
+function markDirty() { hasUnsavedChanges = true; document.getElementById("btnExport").classList.add("btn-unsaved"); }
+function markSaved() { hasUnsavedChanges = false; document.getElementById("btnExport").classList.remove("btn-unsaved"); }
+
+function setFileStatus(text) {
+  const el = document.getElementById("fileStatusLabel");
+  if (el) el.textContent = text;
+}
+
+function calcPackagingTotal(r) {
+  if (Array.isArray(r.packagingItems) && r.packagingItems.length > 0) {
+    return r.packagingItems.reduce((sum, item) => {
+      const ins = getInsumoById(item.insumoId);
+      const precio = ins ? (Number(ins.precio) || 0) : 0;
+      const cant = Number(item.cantidad) || 0;
+      return sum + precio * cant;
+    }, 0);
+  }
+  return Number(r.packaging) || 0;
+}
+
+function calcReceta(r) {
+  let costoIngredientes = 0;
+  let sinPrecio = 0;
+  (r.ingredientes || []).forEach(ing => {
+    const ins = getInsumoById(ing.insumoId);
+    const precio = ins ? (Number(ins.precio) || 0) : 0;
+    if (precio === 0) sinPrecio++;
+    const cb = (Number(ing.cn) || 0) * (1 + (Number(ing.pctDesperdicio) || 0) / 100);
+    costoIngredientes += cb * precio;
+  });
+  const pack = calcPackagingTotal(r);
+  const costoTotal = costoIngredientes + pack;
+  const rend = Number(r.rendimiento) || 1;
+  const costoUnidad = costoTotal / rend;
+  const mult = Number(r.multiplicador) || 3;
+  const precioSugerido = costoUnidad * mult;
+  const margen = precioSugerido - costoUnidad;
+  return { costoIngredientes, pack, costoTotal, rend, costoUnidad, mult, precioSugerido, margen, sinPrecio };
+}
+
+function renderAll() { renderStats(); renderRecetas(); renderInsumos(); renderLista(); }
+
+function renderStats() {
+  const totalRec = data.recetas.length;
+  const totalIns = data.insumos.length;
+  const papeleraCount = data.insumos.filter(i => inferCategoria(i) === "papelera").length;
+  const avgCosto = totalRec ? data.recetas.reduce((a, r) => a + calcReceta(r).costoTotal, 0) / totalRec : 0;
+  document.getElementById("statsGrid").innerHTML = `
+    <div class="stat-card"><div class="stat-label">recetas</div><div class="stat-value">${totalRec}</div></div>
+    <div class="stat-card"><div class="stat-label">insumos</div><div class="stat-value">${totalIns}</div></div>
+    <div class="stat-card"><div class="stat-label">papelera</div><div class="stat-value">${papeleraCount}</div></div>
+    <div class="stat-card"><div class="stat-label">costo prom. receta</div><div class="stat-value">${money(avgCosto)}</div></div>
+  `;
+}
+
+function renderRecetas() {
+  const q = document.getElementById("searchReceta").value.trim().toLowerCase();
+  const grid = document.getElementById("recipeGrid");
+  const sortMode = document.getElementById("sortReceta")?.value || "default";
+  const list = data.recetas
+    .filter(r => !q || (r.nombre || "").toLowerCase().includes(q))
+    .slice()
+    .sort((a, b) => {
+      if (sortMode === "nombre-asc") return compareText(a.nombre, b.nombre);
+      if (sortMode === "nombre-desc") return compareText(b.nombre, a.nombre);
+      return 0;
+    });
+  if (!list.length) {
+    grid.innerHTML = `<div class="empty-state" style="grid-column:1/-1;">sin recetas para mostrar</div>`;
+    return;
+  }
+  grid.innerHTML = list.map(r => {
+    const c = calcReceta(r);
+    return `
+      <div class="recipe-card" data-id="${escapeHtml(r.id)}">
+        <div>
+          <div class="recipe-title">${escapeHtml(r.nombre)}</div>
+          <div class="recipe-meta">
+            <span class="badge">rend: ${numFmt(c.rend, 2)}</span>
+            <span class="badge">pack: ${money(c.pack)}</span>
+            ${c.sinPrecio > 0 ? `<span class="badge badge-warn">${c.sinPrecio} sin $</span>` : `<span class="badge badge-ok">ok</span>`}
+          </div>
+        </div>
+        <div class="recipe-prices">
+          <div class="price-item"><small>costo receta</small><strong>${money(c.costoTotal)}</strong></div>
+          <div class="price-item highlight"><small>sugerido / unid.</small><strong>${money(c.precioSugerido)}</strong></div>
+        </div>
+      </div>`;
+  }).join("");
+  grid.querySelectorAll(".recipe-card").forEach(el => el.addEventListener("click", () => openRecetaModal(el.dataset.id)));
+}
+
+function renderInsumos() {
+  const q = document.getElementById("searchInsumo").value.trim().toLowerCase();
+  const cat = document.getElementById("filterCategoria").value;
+  const onlyZero = document.getElementById("filterZero").checked;
+  const tbody = document.getElementById("insumosBody");
+
+  const insSort = sortState.insumos;
+  const list = data.insumos
+    .filter(i => {
+      const c = inferCategoria(i);
+      if (cat !== "todas" && c !== cat) return false;
+      if (onlyZero && (Number(i.precio) || 0) > 0) return false;
+      if (!q) return true;
+      return (i.nombre || "").toLowerCase().includes(q) || (i.proveedor || "").toLowerCase().includes(q);
+    })
+    .slice()
+    .sort((a, b) => {
+      const dir = insSort.dir === "desc" ? -1 : 1;
+      if (insSort.key === "precio") return ((Number(a.precio) || 0) - (Number(b.precio) || 0)) * dir;
+      if (insSort.key === "categoria") return compareText(inferCategoria(a), inferCategoria(b)) * dir;
+      return compareText(a[insSort.key], b[insSort.key]) * dir;
+    });
+  updateSortIndicators();
+
+  tbody.innerHTML = list.map(i => {
+    const c = inferCategoria(i);
+    return `
+      <tr data-id="${escapeHtml(i.id)}">
+        <td><input type="text" class="inline-input-text ins-nombre" value="${escapeHtml(i.nombre)}" /></td>
+        <td>
+          <select class="ins-cat" style="width:118px; padding:5px 6px;">
+            <option value="comestible" ${c === "comestible" ? "selected" : ""}>comestible</option>
+            <option value="papelera" ${c === "papelera" ? "selected" : ""}>papelera</option>
+          </select>
+        </td>
+        <td>
+          <select class="ins-um" style="width:72px; padding:5px 6px;">
+            ${["kg","l","lt","u","um"].map(u => `<option value="${u}" ${i.um === u ? "selected" : ""}>${u}</option>`).join("")}
+          </select>
+        </td>
+        <td class="num"><input type="number" class="inline-input ins-precio" step="10" min="0" value="${Number(i.precio) || 0}" /></td>
+        <td><input type="text" class="inline-input-text ins-prov" value="${escapeHtml(i.proveedor || "")}" /></td>
+        <td><span class="updated-cell">${escapeHtml(i.actualizado || "-")}</span></td>
+        <td class="num">
+          <div class="actions-cell">
+            <button class="btn btn-sm ins-edit" title="editar insumo">editar</button>
+            <button class="btn btn-sm btn-danger ins-del" title="eliminar insumo">✕</button>
+          </div>
+        </td>
+      </tr>`;
+  }).join("");
+
+  tbody.querySelectorAll("tr[data-id]").forEach(tr => {
+    const ins = getInsumoById(tr.dataset.id);
+    if (!ins) return;
+    tr.querySelector(".ins-nombre").addEventListener("change", e => { ins.nombre = e.target.value.trim(); ins.actualizado = todayISO(); markDirty(); renderAll(); });
+    tr.querySelector(".ins-cat").addEventListener("change", e => { ins.categoria = e.target.value; ins.actualizado = todayISO(); markDirty(); renderStats(); });
+    tr.querySelector(".ins-um").addEventListener("change", e => { ins.um = e.target.value; ins.actualizado = todayISO(); markDirty(); });
+    tr.querySelector(".ins-precio").addEventListener("change", e => { ins.precio = Math.max(0, Number(e.target.value) || 0); ins.actualizado = todayISO(); markDirty(); renderAll(); });
+    tr.querySelector(".ins-prov").addEventListener("change", e => { ins.proveedor = e.target.value.trim(); ins.actualizado = todayISO(); markDirty(); });
+    tr.querySelector(".ins-edit").addEventListener("click", () => openInsumoModal(ins.id));
+    tr.querySelector(".ins-del").addEventListener("click", () => {
+      data.insumos = data.insumos.filter(x => x.id !== ins.id);
+      markDirty(); renderAll();
+    });
+  });
+}
+
+function openInsumoModal(id = null) {
+  editingInsumoId = id;
+  if (id) {
+    const ins = getInsumoById(id);
+    if (!ins) return;
+    document.getElementById("modalInsumoTitle").textContent = "editar insumo";
+    document.getElementById("insModalIdLabel").textContent = `id: ${ins.id}`;
+    document.getElementById("insModalNombre").value = ins.nombre || "";
+    document.getElementById("insModalCategoria").value = inferCategoria(ins);
+    document.getElementById("insModalUM").value = ins.um || "kg";
+    document.getElementById("insModalPrecio").value = Number(ins.precio) || 0;
+    document.getElementById("insModalProv").value = ins.proveedor || "";
+  } else {
+    document.getElementById("modalInsumoTitle").textContent = "nuevo insumo";
+    document.getElementById("insModalIdLabel").textContent = "";
+    document.getElementById("insModalNombre").value = "";
+    document.getElementById("insModalCategoria").value = "comestible";
+    document.getElementById("insModalUM").value = "kg";
+    document.getElementById("insModalPrecio").value = 0;
+    document.getElementById("insModalProv").value = "";
+  }
+  document.getElementById("modalInsumo").classList.add("open");
+  document.getElementById("insModalNombre").focus();
+}
+
+function renderLista() {
+  const q = document.getElementById("searchLista").value.trim().toLowerCase();
+  const tbody = document.getElementById("listaBody");
+  const listaSort = sortState.lista;
+  const list = data.recetas
+    .filter(r => !q || (r.nombre || "").toLowerCase().includes(q))
+    .slice()
+    .sort((a, b) => {
+      const dir = listaSort.dir === "desc" ? -1 : 1;
+      if (listaSort.key === "nombre") return compareText(a.nombre, b.nombre) * dir;
+      const ca = calcReceta(a);
+      const cb = calcReceta(b);
+      const keyMap = {
+        rendimiento: ca.rend - cb.rend,
+        costoTotal: ca.costoTotal - cb.costoTotal,
+        costoUnidad: ca.costoUnidad - cb.costoUnidad,
+        packaging: ca.pack - cb.pack,
+        multiplicador: ca.mult - cb.mult,
+        precioSugerido: ca.precioSugerido - cb.precioSugerido,
+        margen: ca.margen - cb.margen
+      };
+      return (keyMap[listaSort.key] || 0) * dir;
+    });
+  updateSortIndicators();
+  tbody.innerHTML = list.map(r => {
+    const c = calcReceta(r);
+    return `
+      <tr data-id="${escapeHtml(r.id)}" style="cursor:pointer;">
+        <td><strong>${escapeHtml(r.nombre)}</strong></td>
+        <td class="num">${numFmt(c.rend, 2)}</td>
+        <td class="num">${money(c.costoTotal)}</td>
+        <td class="num">${money(c.costoUnidad)}</td>
+        <td class="num">${money(c.pack)}</td>
+        <td class="num">x${numFmt(c.mult, 1)}</td>
+        <td class="num" style="color:var(--primary); font-weight:700;">${money(c.precioSugerido)}</td>
+        <td class="num" style="color:var(--success);">${money(c.margen)}</td>
+      </tr>`;
+  }).join("");
+  tbody.querySelectorAll("tr[data-id]").forEach(tr => tr.addEventListener("click", () => openRecetaModal(tr.dataset.id)));
+}
+
+/* PACKAGING MULTISELECT */
+function renderPackagingMultiselect() {
+  const items = Array.isArray(editingReceta.packagingItems) ? editingReceta.packagingItems : [];
+  const selectedMap = new Map(items.map(x => [x.insumoId, Number(x.cantidad) || 1]));
+  const search = (document.getElementById("packSearch").value || "").trim().toLowerCase();
+
+  const papeleraIns = data.insumos
+    .filter(i => inferCategoria(i) === "papelera")
+    .filter(i => !search || (i.nombre || "").toLowerCase().includes(search))
+    .sort((a, b) => (a.nombre || "").localeCompare(b.nombre || ""));
+
+  const listEl = document.getElementById("packList");
+  listEl.innerHTML = papeleraIns.map(ins => {
+    const checked = selectedMap.has(ins.id);
+    return `
+      <label class="multiselect-item">
+        <input type="checkbox" data-id="${escapeHtml(ins.id)}" ${checked ? "checked" : ""} />
+        <span style="flex:1;">${escapeHtml(ins.nombre)}</span>
+        <span style="color:var(--muted); font-size:12px;">${money(ins.precio)} / ${escapeHtml(ins.um)}</span>
+      </label>`;
+  }).join("") || `<div style="padding:8px; color:var(--muted); font-size:12px;">sin ítems de papelera</div>`;
+
+  listEl.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+    cb.addEventListener("change", () => {
+      const id = cb.dataset.id;
+      if (cb.checked) {
+        if (!selectedMap.has(id)) selectedMap.set(id, 1);
+      } else {
+        selectedMap.delete(id);
+      }
+      editingReceta.packagingItems = Array.from(selectedMap.entries()).map(([insumoId, cantidad]) => ({ insumoId, cantidad }));
+      editingReceta.packaging = calcPackagingTotal(editingReceta);
+      renderPackagingMultiselect();
+      renderRecetaIngredientes();
+    });
+  });
+
+  const chipsEl = document.getElementById("packChips");
+  chipsEl.innerHTML = editingReceta.packagingItems.map((item, idx) => {
+    const ins = getInsumoById(item.insumoId);
+    const subtotal = (ins ? Number(ins.precio) || 0 : 0) * (Number(item.cantidad) || 0);
+    return `
+      <span class="pack-chip">
+        <span>${escapeHtml(ins ? ins.nombre : item.insumoId)}</span>
+        <input type="number" min="0.01" step="0.5" value="${Number(item.cantidad) || 1}" data-idx="${idx}" />
+        <strong>${money(subtotal)}</strong>
+      </span>`;
+  }).join("");
+
+  chipsEl.querySelectorAll("input").forEach(inp => {
+    inp.addEventListener("change", () => {
+      const idx = Number(inp.dataset.idx);
+      editingReceta.packagingItems[idx].cantidad = Math.max(0, Number(inp.value) || 0);
+      editingReceta.packaging = calcPackagingTotal(editingReceta);
+      renderPackagingMultiselect();
+      renderRecetaIngredientes();
+    });
+  });
+
+  const totalPack = calcPackagingTotal(editingReceta);
+  document.getElementById("packTriggerLabel").textContent = editingReceta.packagingItems.length
+    ? `${editingReceta.packagingItems.length} seleccionado(s) · total ${money(totalPack)}`
+    : "seleccionar cajas, pirotines, celofanes, tags...";
+}
+
+function openRecetaModal(id) {
+  if (id) {
+    const orig = data.recetas.find(r => r.id === id);
+    if (!orig) return;
+    editingReceta = JSON.parse(JSON.stringify(orig));
+    editingReceta.packagingItems = Array.isArray(editingReceta.packagingItems) ? editingReceta.packagingItems : [];
+    editingRecetaIsNew = false;
+  } else {
+    editingReceta = {
+      id: `rec_${String(data.recetas.length + 1).padStart(3, "0")}`,
+      nombre: "", categoria: "pastelería", rendimiento: 1, actualizado: todayISO(),
+      multiplicador: Number(document.getElementById("globalMult").value) || 3,
+      packaging: 0, packagingItems: [], notas: "", ingredientes: []
+    };
+    editingRecetaIsNew = true;
+  }
+
+  document.getElementById("recNombre").value = editingReceta.nombre;
+  document.getElementById("recRend").value = editingReceta.rendimiento;
+  document.getElementById("recMult").value = editingReceta.multiplicador || 3;
+  document.getElementById("recNotas").value = editingReceta.notas || "";
+  document.getElementById("packSearch").value = "";
+  document.getElementById("packPanel").classList.add("hidden");
+
+  const sel = document.getElementById("addIngSelect");
+  const foodIns = data.insumos
+    .filter(i => inferCategoria(i) === "comestible")
+    .sort((a, b) => (a.nombre || "").localeCompare(b.nombre || ""));
+  sel.innerHTML = foodIns.map(i => `<option value="${escapeHtml(i.id)}">${escapeHtml(i.nombre)} (${escapeHtml(i.um)}) — ${money(i.precio)}</option>`).join("");
+
+  renderPackagingMultiselect();
+  renderRecetaIngredientes();
+  document.getElementById("modalReceta").classList.add("open");
+}
+
+function renderRecetaIngredientes() {
+  const tbody = document.getElementById("recIngBody");
+  tbody.innerHTML = (editingReceta.ingredientes || []).map((ing, idx) => {
+    const ins = getInsumoById(ing.insumoId);
+    const precio = ins ? Number(ins.precio) || 0 : 0;
+    const cn = Number(ing.cn) || 0;
+    const pct = Number(ing.pctDesperdicio) || 0;
+    const cb = cn * (1 + pct / 100);
+    return `
+      <tr>
+        <td>${escapeHtml(ins ? ins.nombre : ing.nombre)}</td>
+        <td>${escapeHtml(ins ? ins.um : ing.um)}</td>
+        <td class="num"><input type="number" class="inline-input ing-cn" step="0.001" min="0" value="${cn}" data-idx="${idx}" style="width:90px;" /></td>
+        <td class="num"><input type="number" class="inline-input ing-pct" step="1" min="0" value="${pct}" data-idx="${idx}" style="width:70px;" /></td>
+        <td class="num">${numFmt(cb, 3)}</td>
+        <td class="num">${money(precio)}</td>
+        <td class="num"><strong>${money(cb * precio)}</strong></td>
+        <td><button class="btn btn-sm btn-danger ing-del" data-idx="${idx}">✕</button></td>
+      </tr>`;
+  }).join("");
+
+  tbody.querySelectorAll(".ing-cn").forEach(el => el.addEventListener("change", e => { editingReceta.ingredientes[e.target.dataset.idx].cn = Math.max(0, Number(e.target.value) || 0); renderRecetaIngredientes(); }));
+  tbody.querySelectorAll(".ing-pct").forEach(el => el.addEventListener("change", e => { editingReceta.ingredientes[e.target.dataset.idx].pctDesperdicio = Math.max(0, Number(e.target.value) || 0); renderRecetaIngredientes(); }));
+  tbody.querySelectorAll(".ing-del").forEach(el => el.addEventListener("click", e => { editingReceta.ingredientes.splice(Number(e.target.dataset.idx), 1); renderRecetaIngredientes(); }));
+
+  editingReceta.rendimiento = Math.max(0.01, Number(document.getElementById("recRend").value) || 1);
+  editingReceta.multiplicador = Math.max(1, Number(document.getElementById("recMult").value) || 3);
+  const c = calcReceta(editingReceta);
+  document.getElementById("recSummary").innerHTML = `
+    <div class="summary-item"><small>ingredientes</small><strong>${money(c.costoIngredientes)}</strong></div>
+    <div class="summary-item"><small>packaging</small><strong>${money(c.pack)}</strong></div>
+    <div class="summary-item"><small>costo / unid.</small><strong>${money(c.costoUnidad)}</strong></div>
+    <div class="summary-item"><small>sugerido (x${numFmt(c.mult, 1)})</small><strong>${money(c.precioSugerido)}</strong></div>
+  `;
+}
+
+function applyImportedData(parsed) {
+  data = {
+    version: parsed.version || "1.0",
+    exportado: parsed.exportado || "",
+    insumos: (parsed.insumos || []).map(i => ({ ...i, categoria: inferCategoria(i) })),
+    recetas: (parsed.recetas || []).map(rec => ({ ...rec, packagingItems: rec.packagingItems || [] }))
+  };
+  markSaved();
+  renderAll();
+}
+
+async function reloadFromDisk(silent = false) {
+  if (datosFileHandle) {
+    try {
+      const file = await datosFileHandle.getFile();
+      const text = await file.text();
+      applyImportedData(JSON.parse(text));
+      setFileStatus(`actualizado desde ${datosFileHandle.name || "datos.json"}`);
+      if (!silent) showToast("datos.json recargado y pantalla actualizada");
+      return true;
+    } catch (err) {
+      // Fallback to fetch below
+    }
+  }
+  try {
+    const res = await fetch(`./datos.json?v=${Date.now()}`, { cache: "no-store" });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const parsed = await res.json();
+    applyImportedData(parsed);
+    setFileStatus("datos.json cargado");
+    if (!silent) showToast("datos.json recargado y pantalla actualizada");
+    return true;
+  } catch (err) {
+    renderAll();
+    setFileStatus("modo local · usá importar o guardar");
+    if (!silent) showToast("no se pudo leer datos.json automáticamente");
+    return false;
+  }
+}
+
+async function loadDatosJson() {
+  await reloadFromDisk(true);
+}
+
+function buildExportPayload() {
+  return JSON.stringify({
+    version: data.version || "1.0",
+    exportado: formatNow(),
+    insumos: data.insumos.map(i => ({ ...i, categoria: inferCategoria(i) })),
+    recetas: data.recetas.map(rec => ({ ...rec, packaging: calcPackagingTotal(rec), packagingItems: rec.packagingItems || [] }))
+  }, null, 2);
+}
+
+async function saveDatosJson() {
+  const jsonText = buildExportPayload();
+  const supportsPicker = typeof window.showSaveFilePicker === "function" && window.isSecureContext;
+
+  if (supportsPicker) {
+    try {
+      let handle = datosFileHandle;
+      if (!handle) {
+        handle = await window.showSaveFilePicker({
+          suggestedName: "datos.json",
+          types: [{ description: "Archivo JSON", accept: { "application/json": [".json"] } }]
+        });
+        datosFileHandle = handle;
+      }
+      const writable = await handle.createWritable();
+      await writable.write(jsonText);
+      await writable.close();
+      markSaved();
+      await reloadFromDisk(true);
+      setFileStatus(`actualizado y vinculado a ${handle.name || "datos.json"}`);
+      showToast("datos.json sobreescrito y pantalla refrescada");
+      return;
+    } catch (err) {
+      if (err && err.name === "AbortError") {
+        showToast("guardado cancelado");
+        return;
+      }
+      datosFileHandle = null;
+    }
+  }
+
+  const blob = new Blob([jsonText], { type: "application/json" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = "datos.json";
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+  markSaved();
+  renderAll();
+  showToast("datos.json descargado · al reemplazarlo tocá ↻ recargar");
+}
+
+document.getElementById("packTrigger").addEventListener("click", () => document.getElementById("packPanel").classList.toggle("hidden"));
+document.getElementById("packSearch").addEventListener("input", renderPackagingMultiselect);
+document.querySelectorAll(".tab-btn").forEach(btn => btn.addEventListener("click", () => {
+  document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+  btn.classList.add("active");
+  ["recetas","insumos","lista"].forEach(t => document.getElementById(`view-${t}`).classList.toggle("hidden", t !== btn.dataset.tab));
+}));
+["searchReceta","searchInsumo","filterCategoria","filterZero","searchLista"].forEach(id => {
+  document.getElementById(id).addEventListener("input", renderAll);
+  document.getElementById(id).addEventListener("change", renderAll);
+});
+document.getElementById("sortReceta").addEventListener("change", renderRecetas);
+document.querySelectorAll("th.sortable").forEach(th => {
+  th.addEventListener("click", () => {
+    const tbl = th.dataset.table;
+    const key = th.dataset.sort;
+    const cur = sortState[tbl];
+    if (cur.key === key) {
+      cur.dir = cur.dir === "asc" ? "desc" : "asc";
+    } else {
+      cur.key = key;
+      cur.dir = "asc";
+    }
+    renderAll();
+  });
+});
+document.getElementById("btnNewReceta").addEventListener("click", () => openRecetaModal(null));
+document.getElementById("btnCloseReceta").addEventListener("click", () => document.getElementById("modalReceta").classList.remove("open"));
+document.getElementById("btnCancelReceta").addEventListener("click", () => document.getElementById("modalReceta").classList.remove("open"));
+document.getElementById("btnAddIng").addEventListener("click", () => {
+  const ins = getInsumoById(document.getElementById("addIngSelect").value);
+  if (!ins) return;
+  editingReceta.ingredientes.push({ insumoId: ins.id, nombre: ins.nombre, um: ins.um, cn: Number(document.getElementById("addIngCN").value) || 0, pctDesperdicio: 0 });
+  document.getElementById("addIngCN").value = "";
+  renderRecetaIngredientes();
+});
+document.getElementById("btnSaveReceta").addEventListener("click", () => {
+  editingReceta.nombre = document.getElementById("recNombre").value.trim() || "sin nombre";
+  editingReceta.rendimiento = Math.max(0.01, Number(document.getElementById("recRend").value) || 1);
+  editingReceta.multiplicador = Math.max(1, Number(document.getElementById("recMult").value) || 3);
+  editingReceta.packaging = calcPackagingTotal(editingReceta);
+  editingReceta.notas = document.getElementById("recNotas").value.trim();
+  editingReceta.actualizado = todayISO();
+  if (editingRecetaIsNew) data.recetas.push(editingReceta);
+  else {
+    const idx = data.recetas.findIndex(r => r.id === editingReceta.id);
+    if (idx >= 0) data.recetas[idx] = editingReceta;
+  }
+  markDirty();
+  document.getElementById("modalReceta").classList.remove("open");
+  renderAll();
+});
+
+document.getElementById("btnNewInsumo").addEventListener("click", () => openInsumoModal(null));
+document.getElementById("btnCloseInsumo").addEventListener("click", () => document.getElementById("modalInsumo").classList.remove("open"));
+document.getElementById("btnCancelInsumo").addEventListener("click", () => document.getElementById("modalInsumo").classList.remove("open"));
+document.getElementById("btnSaveInsumoModal").addEventListener("click", () => {
+  const nombre = document.getElementById("insModalNombre").value.trim();
+  if (!nombre) return;
+  const categoria = document.getElementById("insModalCategoria").value;
+  const um = document.getElementById("insModalUM").value;
+  const precio = Math.max(0, Number(document.getElementById("insModalPrecio").value) || 0);
+  const proveedor = document.getElementById("insModalProv").value.trim();
+
+  if (editingInsumoId) {
+    const ins = getInsumoById(editingInsumoId);
+    if (ins) {
+      ins.nombre = nombre;
+      ins.categoria = categoria;
+      ins.um = um;
+      ins.precio = precio;
+      ins.proveedor = proveedor;
+      ins.actualizado = todayISO();
+    }
+  } else {
+    data.insumos.push({
+      id: `ins_${String(data.insumos.length + 1).padStart(3, "0")}`,
+      nombre,
+      categoria,
+      um,
+      precio,
+      proveedor,
+      actualizado: todayISO()
+    });
+  }
+  markDirty();
+  document.getElementById("modalInsumo").classList.remove("open");
+  renderAll();
+});
+
+async function handleImport() {
+  if (typeof window.showOpenFilePicker === "function" && window.isSecureContext) {
+    try {
+      const [handle] = await window.showOpenFilePicker({
+        types: [{ description: "Archivo JSON", accept: { "application/json": [".json"] } }],
+        multiple: false
+      });
+      datosFileHandle = handle;
+      const file = await handle.getFile();
+      const text = await file.text();
+      applyImportedData(JSON.parse(text));
+      setFileStatus(`vinculado a ${handle.name || "datos.json"}`);
+      showToast("json importado y vinculado");
+      return;
+    } catch (err) {
+      if (err && err.name === "AbortError") return;
+    }
+  }
+  document.getElementById("fileImport").click();
+}
+
+document.getElementById("btnImport").addEventListener("click", handleImport);
+document.getElementById("fileImport").addEventListener("change", e => {
+  const f = e.target.files[0];
+  if (!f) return;
+  const r = new FileReader();
+  r.onload = ev => {
+    const parsed = JSON.parse(ev.target.result);
+    applyImportedData(parsed);
+    showToast("json importado");
+  };
+  r.readAsText(f);
+  e.target.value = "";
+});
+document.getElementById("btnRefresh").addEventListener("click", () => reloadFromDisk(false));
+document.getElementById("btnExport").addEventListener("click", saveDatosJson);
+
+document.addEventListener("DOMContentLoaded", loadDatosJson);
+</script>
+</body>
+</html>

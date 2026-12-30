@@ -1,0 +1,7585 @@
+{
+  "version": "1.0",
+  "exportado": "30/12/2026, 07:40:50",
+  "insumos": [
+    {
+      "id": "ins_001",
+      "nombre": "pategras/mar del plata",
+      "um": "kg",
+      "precio": 30000,
+      "proveedor": "granja 7 hnos",
+      "actualizado": "2026-12-30",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_002",
+      "nombre": "queso de campo",
+      "um": "kg",
+      "precio": 1500,
+      "proveedor": "granja 7 hnos",
+      "actualizado": "2026-12-29",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_003",
+      "nombre": "manteca",
+      "um": "kg",
+      "precio": 13800,
+      "proveedor": "vacalin",
+      "actualizado": "2026-12-29",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_004",
+      "nombre": "leche",
+      "um": "l",
+      "precio": 2300,
+      "proveedor": "dia casanto 2020",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_005",
+      "nombre": "crema",
+      "um": "l",
+      "precio": 7500,
+      "proveedor": "alpes",
+      "actualizado": "2026-11-05",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_006",
+      "nombre": "queso crema",
+      "um": "kg",
+      "precio": 8300,
+      "proveedor": "dia tregar",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_007",
+      "nombre": "huevo",
+      "um": "u",
+      "precio": 200,
+      "proveedor": "maple granja 6000",
+      "actualizado": "sin precio",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_008",
+      "nombre": "queso parmesano",
+      "um": "kg",
+      "precio": 26000,
+      "proveedor": "fiambreria vaquero",
+      "actualizado": "2026-07-13",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_009",
+      "nombre": "queso pasta dura",
+      "um": "kg",
+      "precio": 23000,
+      "proveedor": "sardo estac granja",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_010",
+      "nombre": "yogurt natural",
+      "um": "kg",
+      "precio": 14640,
+      "proveedor": "dia milkaut sin azucar",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_011",
+      "nombre": "queso mascarpone",
+      "um": "kg",
+      "precio": 14360,
+      "proveedor": "festa dia",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_012",
+      "nombre": "queso maquina",
+      "um": "kg",
+      "precio": 12500,
+      "proveedor": "punta de agua a partir de 200gr",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_013",
+      "nombre": "jamon cocido",
+      "um": "kg",
+      "precio": 17000,
+      "proveedor": "42 a partir de 200gr",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_014",
+      "nombre": "lomito hierbas",
+      "um": "kg",
+      "precio": 14000,
+      "proveedor": "oferta a partir de 200gr",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_015",
+      "nombre": "levadura",
+      "um": "kg",
+      "precio": 12500,
+      "proveedor": "dia calsa",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_016",
+      "nombre": "ricota",
+      "um": "kg",
+      "precio": 9500,
+      "proveedor": "granja",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_017",
+      "nombre": "grasa",
+      "um": "kg",
+      "precio": 2400,
+      "proveedor": "valentino halcon  refinada verde",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_018",
+      "nombre": "margarina de hojaldre",
+      "um": "kg",
+      "precio": 4620,
+      "proveedor": "calsa alpes",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_019",
+      "nombre": "leche condensada",
+      "um": "kg",
+      "precio": 14367,
+      "proveedor": "dia nestle",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_020",
+      "nombre": "vinagre",
+      "um": "lt",
+      "precio": 1970,
+      "proveedor": "dia menoyo lt",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_021",
+      "nombre": "fécula de mandioca",
+      "um": "kg",
+      "precio": 3600,
+      "proveedor": "cocina con valentino",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_022",
+      "nombre": "sal",
+      "um": "kg",
+      "precio": 3580,
+      "proveedor": "dia celusal",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_023",
+      "nombre": "harina 000",
+      "um": "kg",
+      "precio": 1100,
+      "proveedor": "carrefour tasara dia cañuelas",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_024",
+      "nombre": "harina 0000",
+      "um": "kg",
+      "precio": 1500,
+      "proveedor": "dia morixe carrefour chacabuco",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_025",
+      "nombre": "harina de almendras",
+      "um": "kg",
+      "precio": 4200,
+      "proveedor": "coco",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_026",
+      "nombre": "cacao amargo",
+      "um": "kg",
+      "precio": 27500,
+      "proveedor": "alpino alpes",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_027",
+      "nombre": "chocolate cobertura semi amargo 71",
+      "um": "kg",
+      "precio": 26700,
+      "proveedor": "tronador valentino amargo 71%",
+      "actualizado": "alpes amargo nro 87 70% $30850",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_028",
+      "nombre": "chocolate cobertura semi amargo",
+      "um": "kg",
+      "precio": 22100,
+      "proveedor": "cocina por valentino",
+      "actualizado": "2026-12-30",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_029",
+      "nombre": "chocolate cobertura con leche",
+      "um": "kg",
+      "precio": 22000,
+      "proveedor": "tronador valentino",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_030",
+      "nombre": "chocolate cobertura blanco",
+      "um": "kg",
+      "precio": 26700,
+      "proveedor": "tronador valentino",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_031",
+      "nombre": "baño alfajores",
+      "um": "kg",
+      "precio": 13400,
+      "proveedor": "alpes fenix 501",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_032",
+      "nombre": "bicarbonato de sodio",
+      "um": "kg",
+      "precio": 2900,
+      "proveedor": "valentino alzol",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_033",
+      "nombre": "polvo de hornear",
+      "um": "kg",
+      "precio": 5900,
+      "proveedor": "valentino",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_034",
+      "nombre": "almidon de maiz",
+      "um": "kg",
+      "precio": 2200,
+      "proveedor": "valentino",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_035",
+      "nombre": "azucar",
+      "um": "kg",
+      "precio": 1500,
+      "proveedor": "dia",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_036",
+      "nombre": "azucar impalpable",
+      "um": "kg",
+      "precio": 4700,
+      "proveedor": "valentino talco",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_037",
+      "nombre": "azucar rubia",
+      "um": "kg",
+      "precio": 2400,
+      "proveedor": "valentino mayana",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_038",
+      "nombre": "azucar negra",
+      "um": "kg",
+      "precio": 2300,
+      "proveedor": "valentino",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_039",
+      "nombre": "nueces",
+      "um": "kg",
+      "precio": 18500,
+      "proveedor": "frutos coco cuartos extra light",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_040",
+      "nombre": "esencia de vainilla",
+      "um": "l",
+      "precio": 36600,
+      "proveedor": "valentino castillo",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_041",
+      "nombre": "dulce de leche",
+      "um": "kg",
+      "precio": 6000,
+      "proveedor": "x1 kg valentino vacalin sachet",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_042",
+      "nombre": "dulce de leche heladero",
+      "um": "kg",
+      "precio": 4527,
+      "proveedor": "doña clara web x 500gr",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_043",
+      "nombre": "almendras",
+      "um": "kg",
+      "precio": 25000,
+      "proveedor": "frutos coco nacional",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_044",
+      "nombre": "pasta de mani",
+      "um": "kg",
+      "precio": 6600,
+      "proveedor": "valentino entrenuts 1kg",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_045",
+      "nombre": "mani",
+      "um": "kg",
+      "precio": 3000,
+      "proveedor": "frutos coco",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_046",
+      "nombre": "chips de chocolate",
+      "um": "kg",
+      "precio": 7300,
+      "proveedor": "valentino alpino",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_047",
+      "nombre": "baño reposteria blanco",
+      "um": "kg",
+      "precio": 11500,
+      "proveedor": "alpino pins 1kg  valentino",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_048",
+      "nombre": "baño reposteria semi",
+      "um": "kg",
+      "precio": 11500,
+      "proveedor": "alpino pins 1kg  valentino",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_049",
+      "nombre": "baño reposteria leche",
+      "um": "kg",
+      "precio": 11500,
+      "proveedor": "alpino pins 1kg  valentino",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_050",
+      "nombre": "baño chocolate de pistacho",
+      "um": "kg",
+      "precio": 20750,
+      "proveedor": "carat valentino",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_051",
+      "nombre": "coco rayado",
+      "um": "kg",
+      "precio": 6900,
+      "proveedor": "frutos coco",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_052",
+      "nombre": "miel",
+      "um": "kg",
+      "precio": 4400,
+      "proveedor": "frutos coco",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_053",
+      "nombre": "canela molida",
+      "um": "kg",
+      "precio": 11800,
+      "proveedor": "frutos coco",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_054",
+      "nombre": "semilla amapola",
+      "um": "kg",
+      "precio": 26000,
+      "proveedor": "frutos coco",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_055",
+      "nombre": "mix semillas",
+      "um": "kg",
+      "precio": 3800,
+      "proveedor": "frutos coco",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_056",
+      "nombre": "aji molido",
+      "um": "kg",
+      "precio": 10800,
+      "proveedor": "frutos coco",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_057",
+      "nombre": "polenta",
+      "um": "kg",
+      "precio": 1700,
+      "proveedor": "dia pronta",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_058",
+      "nombre": "glucosa",
+      "um": "kg",
+      "precio": 11400,
+      "proveedor": "la botica ciotti",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_059",
+      "nombre": "pistacho",
+      "um": "kg",
+      "precio": 64000,
+      "proveedor": "pepas coco",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_060",
+      "nombre": "avellanas",
+      "um": "kg",
+      "precio": 34750,
+      "proveedor": "frutos coco",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_061",
+      "nombre": "castañas",
+      "um": "kg",
+      "precio": 18300,
+      "proveedor": "frutos coco",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_062",
+      "nombre": "pasas rubias",
+      "um": "kg",
+      "precio": 7600,
+      "proveedor": "frutos coco",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_063",
+      "nombre": "aceite",
+      "um": "kg",
+      "precio": 4900,
+      "proveedor": "dia natura",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_064",
+      "nombre": "vino blanco",
+      "um": "kg",
+      "precio": 5000,
+      "proveedor": "chardonay/torrontes",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_065",
+      "nombre": "vino dulce moscato",
+      "um": "lt",
+      "precio": 6400,
+      "proveedor": "carrefour",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_066",
+      "nombre": "jengibre en polvo",
+      "um": "kg",
+      "precio": 12000,
+      "proveedor": "frutos coco",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_067",
+      "nombre": "manteca de cacao",
+      "um": "kg",
+      "precio": 56500,
+      "proveedor": "valentino x 1kg",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_068",
+      "nombre": "pasas negras",
+      "um": "kg",
+      "precio": 7300,
+      "proveedor": "frutos coco jumbo",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_069",
+      "nombre": "edulcorante",
+      "um": "lt",
+      "precio": 13500,
+      "proveedor": "dia hileret clasico",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_070",
+      "nombre": "esencia panetone",
+      "um": "lt",
+      "precio": 150000,
+      "proveedor": "el castillo valentino",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_071",
+      "nombre": "galletita lincoln",
+      "um": "kg",
+      "precio": 12800,
+      "proveedor": "dia paquetes grande x 3",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_072",
+      "nombre": "oreo",
+      "um": "kg",
+      "precio": 18800,
+      "proveedor": "dia oferta mes",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_073",
+      "nombre": "chocolinas",
+      "um": "kg",
+      "precio": 11344,
+      "proveedor": "dia paquete grande chocolina",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_074",
+      "nombre": "licor triplesec",
+      "um": "lt",
+      "precio": 6500,
+      "proveedor": "licor naranja",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_075",
+      "nombre": "polvo dorado",
+      "um": "kg",
+      "precio": 488000,
+      "proveedor": "duft color valentino",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_076",
+      "nombre": "gelatina",
+      "um": "kg",
+      "precio": 28000,
+      "proveedor": "valentino arzol x250kg",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_077",
+      "nombre": "pasta cubre torta color",
+      "um": "kg",
+      "precio": 6400,
+      "proveedor": "valentino",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_078",
+      "nombre": "café instantaneo",
+      "um": "kg",
+      "precio": 50200,
+      "proveedor": "la virginia  pack ahorro dia",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_079",
+      "nombre": "pasta cubre torta blanco",
+      "um": "kg",
+      "precio": 5200,
+      "proveedor": "valentino vainilla",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_080",
+      "nombre": "pectina",
+      "um": "kg",
+      "precio": 100670,
+      "proveedor": "la botica pastelar",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_081",
+      "nombre": "lentejas de chocolate",
+      "um": "kg",
+      "precio": 21400,
+      "proveedor": "arcord alpes",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_082",
+      "nombre": "frutilla",
+      "um": "kg",
+      "precio": 4000,
+      "proveedor": "congeladas",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_083",
+      "nombre": "frambuesa",
+      "um": "kg",
+      "precio": 17700,
+      "proveedor": "partidas",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_084",
+      "nombre": "frambuesa entera",
+      "um": "kg",
+      "precio": 19050,
+      "proveedor": "",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_085",
+      "nombre": "manzana verde",
+      "um": "kg",
+      "precio": 5000,
+      "proveedor": "verduleria",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_086",
+      "nombre": "limon",
+      "um": "kg",
+      "precio": 3000,
+      "proveedor": "BOLITA",
+      "actualizado": "2026-12-30",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_087",
+      "nombre": "pasta de pistacho",
+      "um": "kg",
+      "precio": 150800,
+      "proveedor": "botica",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_088",
+      "nombre": "naranja",
+      "um": "kg",
+      "precio": 1500,
+      "proveedor": "dia",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_089",
+      "nombre": "arandanos pasas",
+      "um": "kg",
+      "precio": 12000,
+      "proveedor": "coco",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_090",
+      "nombre": "arandanos congelados",
+      "um": "kg",
+      "precio": 14540,
+      "proveedor": "malodia",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_091",
+      "nombre": "maracuya",
+      "um": "kg",
+      "precio": 13130,
+      "proveedor": "con semillas",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_092",
+      "nombre": "mermelada de damascos",
+      "um": "kg",
+      "precio": 6900,
+      "proveedor": "carrefour emeth",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_093",
+      "nombre": "frutos rojos",
+      "um": "kg",
+      "precio": 16680,
+      "proveedor": "mix bosque congelados parque",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_094",
+      "nombre": "ajo",
+      "um": "kg",
+      "precio": 18250,
+      "proveedor": "Bolita",
+      "actualizado": "2026-12-30",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_095",
+      "nombre": "tomate",
+      "um": "kg",
+      "precio": 2800,
+      "proveedor": "Bolita",
+      "actualizado": "2026-12-30",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_096",
+      "nombre": "cebolla",
+      "um": "kg",
+      "precio": 700,
+      "proveedor": "Bolita",
+      "actualizado": "2026-12-30",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_097",
+      "nombre": "zanahoria",
+      "um": "kg",
+      "precio": 2500,
+      "proveedor": "Verduleria Don adrian",
+      "actualizado": "2026-12-30",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_098",
+      "nombre": "dulce de membrillo",
+      "um": "kg",
+      "precio": 3790,
+      "proveedor": "granja",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_099",
+      "nombre": "lima",
+      "um": "kg",
+      "precio": 6590,
+      "proveedor": "dia",
+      "actualizado": "",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_100",
+      "nombre": "bolsita craft",
+      "um": "u",
+      "precio": 150,
+      "proveedor": "Dipack mosconi",
+      "actualizado": "2026-12-30",
+      "categoria": "papelera"
+    },
+    {
+      "id": "ins_101",
+      "nombre": "etiqueta",
+      "um": "u",
+      "precio": 30,
+      "proveedor": "",
+      "actualizado": "",
+      "categoria": "papelera"
+    },
+    {
+      "id": "ins_102",
+      "nombre": "polipropileno 8 x 15",
+      "um": "u",
+      "precio": 12,
+      "proveedor": "x 200 unidades papelera centro",
+      "actualizado": "",
+      "categoria": "papelera"
+    },
+    {
+      "id": "ins_103",
+      "nombre": "polipropileno 10 x 20",
+      "um": "u",
+      "precio": 15,
+      "proveedor": "x 200 unidades papelera centro",
+      "actualizado": "",
+      "categoria": "papelera"
+    },
+    {
+      "id": "ins_104",
+      "nombre": "polipropileno 12 x 20",
+      "um": "u",
+      "precio": 16,
+      "proveedor": "x 200 unidades papelera centro",
+      "actualizado": "",
+      "categoria": "papelera"
+    },
+    {
+      "id": "ins_105",
+      "nombre": "caja bombones fosforera",
+      "um": "u",
+      "precio": 900,
+      "proveedor": "bauleto",
+      "actualizado": "2026-12-30",
+      "categoria": "papelera"
+    },
+    {
+      "id": "ins_106",
+      "nombre": "caja alfa craft 69 c   marron alfajores",
+      "um": "u",
+      "precio": 850,
+      "proveedor": "23x 7.5 x 4 coper box devoto",
+      "actualizado": "",
+      "categoria": "papelera"
+    },
+    {
+      "id": "ins_107",
+      "nombre": "caja mediana blanca ventana 15 cv chica",
+      "um": "u",
+      "precio": 558,
+      "proveedor": "24 x 16 x 4",
+      "actualizado": "",
+      "categoria": "papelera"
+    },
+    {
+      "id": "ins_108",
+      "nombre": "caja blanca gr 85 cv box grande",
+      "um": "u",
+      "precio": 1480,
+      "proveedor": "30 x 22.5 x10",
+      "actualizado": "",
+      "categoria": "papelera"
+    },
+    {
+      "id": "ins_109",
+      "nombre": "caja x 6 muffin 44cv box chico",
+      "um": "u",
+      "precio": 1165,
+      "proveedor": "26,5 x 18 x 9",
+      "actualizado": "",
+      "categoria": "papelera"
+    },
+    {
+      "id": "ins_110",
+      "nombre": "drip tortas cumple 20x20x20",
+      "um": "u",
+      "precio": 972,
+      "proveedor": "pack cakes x 25",
+      "actualizado": "",
+      "categoria": "papelera"
+    },
+    {
+      "id": "ins_111",
+      "nombre": "drip tortas cumple 25x25x25",
+      "um": "u",
+      "precio": 1267,
+      "proveedor": "pack cakes x 25",
+      "actualizado": "",
+      "categoria": "papelera"
+    },
+    {
+      "id": "ins_112",
+      "nombre": "torta y tarta 20x20x 10",
+      "um": "u",
+      "precio": 1300,
+      "proveedor": "pack cakes",
+      "actualizado": "",
+      "categoria": "papelera"
+    },
+    {
+      "id": "ins_113",
+      "nombre": "torta y tarta 25x25x 10",
+      "um": "u",
+      "precio": 1019,
+      "proveedor": "pack cakes",
+      "actualizado": "",
+      "categoria": "papelera"
+    },
+    {
+      "id": "ins_114",
+      "nombre": "caja degustacion 25x20x6",
+      "um": "u",
+      "precio": 1885,
+      "proveedor": "pack cakes",
+      "actualizado": "",
+      "categoria": "papelera"
+    },
+    {
+      "id": "ins_115",
+      "nombre": "base rigida torta cumple 25diam",
+      "um": "u",
+      "precio": 1119,
+      "proveedor": "pack cakes",
+      "actualizado": "",
+      "categoria": "papelera"
+    },
+    {
+      "id": "ins_116",
+      "nombre": "base rigida torta cumple 20diam",
+      "um": "kg",
+      "precio": 911,
+      "proveedor": "pack cakes",
+      "actualizado": "",
+      "categoria": "papelera"
+    },
+    {
+      "id": "ins_117",
+      "nombre": "discos 10 cm",
+      "um": "u",
+      "precio": 170,
+      "proveedor": "pack cakes",
+      "actualizado": "",
+      "categoria": "papelera"
+    },
+    {
+      "id": "ins_118",
+      "nombre": "base lingote 13x5",
+      "um": "u",
+      "precio": 147,
+      "proveedor": "pack cakes",
+      "actualizado": "",
+      "categoria": "papelera"
+    },
+    {
+      "id": "ins_119",
+      "nombre": "pirotin",
+      "um": "u",
+      "precio": 30,
+      "proveedor": "nuevo emporio  nro 10 blanco",
+      "actualizado": "",
+      "categoria": "papelera"
+    },
+    {
+      "id": "ins_120",
+      "nombre": "base carton simple 20cm",
+      "um": "u",
+      "precio": 350,
+      "proveedor": "papelera centro efectivo",
+      "actualizado": "",
+      "categoria": "papelera"
+    },
+    {
+      "id": "ins_121",
+      "nombre": "tag frases",
+      "um": "u",
+      "precio": 65,
+      "proveedor": "papeleta",
+      "actualizado": "2026-12-30",
+      "categoria": "papelera"
+    },
+    {
+      "id": "ins_122",
+      "nombre": "pirotin tulipa",
+      "um": "u",
+      "precio": 55,
+      "proveedor": "valentino caja x 50",
+      "actualizado": "",
+      "categoria": "papelera"
+    },
+    {
+      "id": "ins_123",
+      "nombre": "molde budin papel x 250gr- 185x50x40",
+      "um": "u",
+      "precio": 200,
+      "proveedor": "valentino",
+      "actualizado": "",
+      "categoria": "papelera"
+    },
+    {
+      "id": "ins_124",
+      "nombre": "molde pan dulce  papel genoves 14cm",
+      "um": "u",
+      "precio": 157,
+      "proveedor": "nuevo emporio",
+      "actualizado": "",
+      "categoria": "papelera"
+    },
+    {
+      "id": "ins_125",
+      "nombre": "hilo encerado x 70mt",
+      "um": "kg",
+      "precio": 1500,
+      "proveedor": "garage",
+      "actualizado": "2026-12-30",
+      "categoria": "papelera"
+    },
+    {
+      "id": "ins_126",
+      "nombre": "chocolate blanco",
+      "um": "kg",
+      "precio": 0,
+      "proveedor": "alpes",
+      "actualizado": "2026-12-30",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_127",
+      "nombre": "agar agar",
+      "um": "kg",
+      "precio": 58088,
+      "proveedor": "dietetica",
+      "actualizado": "2026-12-30",
+      "categoria": "comestible"
+    },
+    {
+      "id": "ins_128",
+      "nombre": "copos de arroz",
+      "um": "kg",
+      "precio": 10,
+      "proveedor": "dietetica",
+      "actualizado": "2026-12-30",
+      "categoria": "comestible"
+    }
+  ],
+  "recetas": [
+    {
+      "id": "rec_001",
+      "nombre": "cumple buttercream",
+      "categoria": "pastelería",
+      "rendimiento": 1,
+      "actualizado": "2026-12-30",
+      "multiplicador": 3,
+      "packaging": 3004,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.33,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_033",
+          "nombre": "polvo de hornear",
+          "um": "kg",
+          "cn": 0.02,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_022",
+          "nombre": "sal",
+          "um": "kg",
+          "cn": 0.003,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_026",
+          "nombre": "cacao amargo",
+          "um": "kg",
+          "cn": 0.05,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.17,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.45,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_004",
+          "nombre": "leche",
+          "um": "lt",
+          "cn": 0.34,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_086",
+          "nombre": "limon",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_032",
+          "nombre": "bicarbonato de sodio",
+          "um": "kg",
+          "cn": 0.01,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_020",
+          "nombre": "vinagre",
+          "um": "u",
+          "cn": 0.01,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_027",
+          "nombre": "chocolate cobertura semi amargo 71",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_041",
+          "nombre": "dulce de leche",
+          "um": "kg",
+          "cn": 0.3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_005",
+          "nombre": "crema",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.175,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.245,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_093",
+          "nombre": "frutos rojos",
+          "um": "kg",
+          "cn": 0,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": [
+        {
+          "insumoId": "ins_115",
+          "cantidad": 1
+        },
+        {
+          "insumoId": "ins_114",
+          "cantidad": 1
+        }
+      ]
+    },
+    {
+      "id": "rec_002",
+      "nombre": "cumple forrada",
+      "categoria": "pastelería",
+      "rendimiento": 1,
+      "actualizado": "",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.36,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.17,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.45,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_033",
+          "nombre": "polvo de hornear",
+          "um": "kg",
+          "cn": 0.02,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_026",
+          "nombre": "cacao amargo",
+          "um": "kg",
+          "cn": 0.035,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_004",
+          "nombre": "leche",
+          "um": "kg",
+          "cn": 0.34,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_028",
+          "nombre": "chocolate cobertura semi amargo",
+          "um": "kg",
+          "cn": 0.3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_005",
+          "nombre": "crema",
+          "um": "kg",
+          "cn": 0.215,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_048",
+          "nombre": "baño reposteria semi",
+          "um": "kg",
+          "cn": 0.6,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_079",
+          "nombre": "pasta cubre torta blanco",
+          "um": "kg",
+          "cn": 1.5,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_005",
+          "nombre": "crema",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_075",
+          "nombre": "polvo dorado",
+          "um": "kg",
+          "cn": 0.004,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_086",
+          "nombre": "limon",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_032",
+          "nombre": "bicarbonato de sodio",
+          "um": "kg",
+          "cn": 0.015,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_020",
+          "nombre": "vinagre",
+          "um": "kg",
+          "cn": 0.015,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_003",
+      "nombre": "focaccia",
+      "categoria": "pastelería",
+      "rendimiento": 5,
+      "actualizado": "",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.5,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_063",
+          "nombre": "aceite",
+          "um": "kg",
+          "cn": 0.05,
+          "pctDesperdicio": 6
+        },
+        {
+          "insumoId": "ins_064",
+          "nombre": "vino blanco",
+          "um": "kg",
+          "cn": 0.04,
+          "pctDesperdicio": 8
+        },
+        {
+          "insumoId": "ins_022",
+          "nombre": "sal",
+          "um": "u",
+          "cn": 0.01,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_015",
+          "nombre": "levadura",
+          "um": "kg",
+          "cn": 0.02,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_095",
+          "nombre": "tomate",
+          "um": "kg",
+          "cn": 0.07,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_094",
+          "nombre": "ajo",
+          "um": "kg",
+          "cn": 0.025,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_096",
+          "nombre": "cebolla",
+          "um": "kg",
+          "cn": 0.05,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_004",
+      "nombre": "ejemplo chipa",
+      "categoria": "pastelería",
+      "rendimiento": 40,
+      "actualizado": "",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_021",
+          "nombre": "fécula de mandioca",
+          "um": "kg",
+          "cn": 0.3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_001",
+          "nombre": "pategras/mar del plata",
+          "um": "kg",
+          "cn": 0.13,
+          "pctDesperdicio": 6
+        },
+        {
+          "insumoId": "ins_008",
+          "nombre": "queso parmesano",
+          "um": "kg",
+          "cn": 0.06,
+          "pctDesperdicio": 8
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.05,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_004",
+          "nombre": "leche",
+          "um": "l",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_022",
+          "nombre": "sal",
+          "um": "kg",
+          "cn": 0.01,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_088",
+          "nombre": "naranja",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_005",
+      "nombre": "alfajor de pistachos",
+      "categoria": "pastelería",
+      "rendimiento": 20,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.134,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.223,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_087",
+          "nombre": "pasta de pistacho",
+          "um": "kg",
+          "cn": 0.025,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_030",
+          "nombre": "chocolate cobertura blanco",
+          "um": "kg",
+          "cn": 0.135,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_005",
+          "nombre": "crema",
+          "um": "kg",
+          "cn": 0.05,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_087",
+          "nombre": "pasta de pistacho",
+          "um": "kg",
+          "cn": 0.01,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.013,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_006",
+      "nombre": "alfajor sablee",
+      "categoria": "pastelería",
+      "rendimiento": 20,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.134,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.223,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_041",
+          "nombre": "dulce de leche",
+          "um": "kg",
+          "cn": 0.3,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_007",
+      "nombre": "alfajor de nuez",
+      "categoria": "pastelería",
+      "rendimiento": 34,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.175,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.325,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_039",
+          "nombre": "nueces",
+          "um": "kg",
+          "cn": 0.125,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.085,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_086",
+          "nombre": "limon",
+          "um": "kg",
+          "cn": 0.05,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_040",
+          "nombre": "esencia de vainilla",
+          "um": "l",
+          "cn": 0.005,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_041",
+          "nombre": "dulce de leche",
+          "um": "kg",
+          "cn": 0.4,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_008",
+      "nombre": "alfajor marroc",
+      "categoria": "pastelería",
+      "rendimiento": 20,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.134,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.223,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_029",
+          "nombre": "chocolate cobertura con leche",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_044",
+          "nombre": "pasta de mani",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_009",
+      "nombre": "alfajor chocolate",
+      "categoria": "pastelería",
+      "rendimiento": 50,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.14,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_052",
+          "nombre": "miel",
+          "um": "kg",
+          "cn": 0.05,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.34,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_034",
+          "nombre": "almidon de maiz",
+          "um": "kg",
+          "cn": 0.16,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_026",
+          "nombre": "cacao amargo",
+          "um": "kg",
+          "cn": 0.06,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_041",
+          "nombre": "dulce de leche",
+          "um": "kg",
+          "cn": 0.8,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_031",
+          "nombre": "baño alfajores",
+          "um": "kg",
+          "cn": 0.8,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_010",
+      "nombre": "alfajor maicena",
+      "categoria": "pastelería",
+      "rendimiento": 20,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.075,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_036",
+          "nombre": "azucar impalpable",
+          "um": "kg",
+          "cn": 0.075,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_040",
+          "nombre": "esencia de vainilla",
+          "um": "u",
+          "cn": 0.01,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "kg",
+          "cn": 5,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_034",
+          "nombre": "almidon de maiz",
+          "um": "kg",
+          "cn": 0.2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.05,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_033",
+          "nombre": "polvo de hornear",
+          "um": "kg",
+          "cn": 0.005,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_041",
+          "nombre": "dulce de leche",
+          "um": "kg",
+          "cn": 0.3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_051",
+          "nombre": "coco rayado",
+          "um": "kg",
+          "cn": 0.05,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_011",
+      "nombre": "barra choco semi (gr)",
+      "categoria": "pastelería",
+      "rendimiento": 1,
+      "actualizado": "actualizado 22/06/2023",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_028",
+          "nombre": "chocolate cobertura semi amargo",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_100",
+          "nombre": "bolsita craft",
+          "um": "u",
+          "cn": 1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_101",
+          "nombre": "etiqueta",
+          "um": "u",
+          "cn": 1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_103",
+          "nombre": "polipropileno 10 x 20",
+          "um": "u",
+          "cn": 1,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_012",
+      "nombre": "barra choco blanco (gr)",
+      "categoria": "pastelería",
+      "rendimiento": 1,
+      "actualizado": "actualizado 08/06/2023",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_030",
+          "nombre": "chocolate cobertura blanco",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_100",
+          "nombre": "bolsita craft",
+          "um": "u",
+          "cn": 1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_101",
+          "nombre": "etiqueta",
+          "um": "u",
+          "cn": 2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_103",
+          "nombre": "polipropileno 10 x 20",
+          "um": "u",
+          "cn": 1,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_013",
+      "nombre": "barra choco con leche (gr)",
+      "categoria": "pastelería",
+      "rendimiento": 1,
+      "actualizado": "actualizado 08/06",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_029",
+          "nombre": "chocolate cobertura con leche",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_100",
+          "nombre": "bolsita craft",
+          "um": "u",
+          "cn": 1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_101",
+          "nombre": "etiqueta",
+          "um": "u",
+          "cn": 2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_103",
+          "nombre": "polipropileno 10 x 20",
+          "um": "u",
+          "cn": 1,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_014",
+      "nombre": "marroc",
+      "categoria": "pastelería",
+      "rendimiento": 3,
+      "actualizado": "actualizado 4/07",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_029",
+          "nombre": "chocolate cobertura con leche",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_126",
+          "nombre": "chocolate blanco",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_044",
+          "nombre": "pasta de mani",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_101",
+          "nombre": "etiqueta",
+          "um": "u",
+          "cn": 1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_103",
+          "nombre": "polipropileno 10 x 20",
+          "um": "u",
+          "cn": 1,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_015",
+      "nombre": "galle muñeco jengibre sablee",
+      "categoria": "pastelería",
+      "rendimiento": 45,
+      "actualizado": "actualizado 17/12",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.25,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_022",
+          "nombre": "sal",
+          "um": "kg",
+          "cn": 0.005,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_040",
+          "nombre": "esencia de vainilla",
+          "um": "kg",
+          "cn": 0.005,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "kg",
+          "cn": 5,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.5,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_036",
+          "nombre": "azucar impalpable",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "um",
+          "cn": 1,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_016",
+      "nombre": "galle jengibre (2027 gross)",
+      "categoria": "pastelería",
+      "rendimiento": 26,
+      "actualizado": "actualizado 17/12",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_004",
+          "nombre": "leche",
+          "um": "kg",
+          "cn": 0.05,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_032",
+          "nombre": "bicarbonato de sodio",
+          "um": "kg",
+          "cn": 0.005,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_053",
+          "nombre": "canela molida",
+          "um": "kg",
+          "cn": 0.01,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_066",
+          "nombre": "jengibre en polvo",
+          "um": "kg",
+          "cn": 0.01,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_052",
+          "nombre": "miel",
+          "um": "kg",
+          "cn": 0.125,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_036",
+          "nombre": "azucar impalpable",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "um",
+          "cn": 0,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_017",
+      "nombre": "galle jengibre",
+      "categoria": "pastelería",
+      "rendimiento": 50,
+      "actualizado": "actualizado 17/12",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_038",
+          "nombre": "azucar negra",
+          "um": "kg",
+          "cn": 0.21,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_032",
+          "nombre": "bicarbonato de sodio",
+          "um": "kg",
+          "cn": 0.005,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_053",
+          "nombre": "canela molida",
+          "um": "kg",
+          "cn": 0.015,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.56,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_066",
+          "nombre": "jengibre en polvo",
+          "um": "kg",
+          "cn": 0.015,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.25,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_052",
+          "nombre": "miel",
+          "um": "kg",
+          "cn": 0.12,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_036",
+          "nombre": "azucar impalpable",
+          "um": "kg",
+          "cn": 0.25,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "um",
+          "cn": 1,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_018",
+      "nombre": "turron choco",
+      "categoria": "pastelería",
+      "rendimiento": 10,
+      "actualizado": "actualizado  17/12",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_043",
+          "nombre": "almendras",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.04,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "u",
+          "cn": 0.47,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_028",
+          "nombre": "chocolate cobertura semi amargo",
+          "um": "kg",
+          "cn": 0.2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "kg",
+          "cn": 2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_058",
+          "nombre": "glucosa",
+          "um": "kg",
+          "cn": 0.14,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_067",
+          "nombre": "manteca de cacao",
+          "um": "kg",
+          "cn": 0.04,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_052",
+          "nombre": "miel",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_059",
+          "nombre": "pistacho",
+          "um": "kg",
+          "cn": 0.4,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_060",
+          "nombre": "avellanas",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_019",
+      "nombre": "mini tartitas",
+      "categoria": "pastelería",
+      "rendimiento": 40,
+      "actualizado": "actualizado 16/2/2024",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.134,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "um",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "kg",
+          "cn": 2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.223,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_041",
+          "nombre": "dulce de leche",
+          "um": "lt",
+          "cn": 0.3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_028",
+          "nombre": "chocolate cobertura semi amargo",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_005",
+          "nombre": "crema",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_020",
+      "nombre": "garrapiñada de castaña",
+      "categoria": "pastelería",
+      "rendimiento": 1,
+      "actualizado": "actualizado 05/11/2026",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_061",
+          "nombre": "castañas",
+          "um": "kg",
+          "cn": 0.05,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_043",
+          "nombre": "almendras",
+          "um": "kg",
+          "cn": 0.05,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "u",
+          "cn": 0.05,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_040",
+          "nombre": "esencia de vainilla",
+          "um": "kg",
+          "cn": 0.005,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_021",
+      "nombre": "cookie pistacho y frambuesa",
+      "categoria": "pastelería",
+      "rendimiento": 12,
+      "actualizado": "actualizado 16/2/2024",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.111,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_059",
+          "nombre": "pistacho",
+          "um": "um",
+          "cn": 0.034,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_038",
+          "nombre": "azucar negra",
+          "um": "kg",
+          "cn": 0.03,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "kg",
+          "cn": 1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "lt",
+          "cn": 0.103,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.173,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_040",
+          "nombre": "esencia de vainilla",
+          "um": "kg",
+          "cn": 0.005,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_033",
+          "nombre": "polvo de hornear",
+          "um": "kg",
+          "cn": 0.008,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_058",
+          "nombre": "glucosa",
+          "um": "kg",
+          "cn": 0.034,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_022",
+          "nombre": "sal",
+          "um": "kg",
+          "cn": 0.002,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_088",
+          "nombre": "naranja",
+          "um": "kg",
+          "cn": 0.3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_059",
+          "nombre": "pistacho",
+          "um": "kg",
+          "cn": 0.065,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_030",
+          "nombre": "chocolate cobertura blanco",
+          "um": "kg",
+          "cn": 0.065,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_083",
+          "nombre": "frambuesa",
+          "um": "kg",
+          "cn": 0.182,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.091,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_058",
+          "nombre": "glucosa",
+          "um": "kg",
+          "cn": 0.028,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_127",
+          "nombre": "agar agar",
+          "um": "kg",
+          "cn": 0.002,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_022",
+      "nombre": "mantecol con chocolate",
+      "categoria": "pastelería",
+      "rendimiento": 6,
+      "actualizado": "actualizado 16/2/2024",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_044",
+          "nombre": "pasta de mani",
+          "um": "kg",
+          "cn": 0.25,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "um",
+          "cn": 1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_052",
+          "nombre": "miel",
+          "um": "kg",
+          "cn": 0.04,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_040",
+          "nombre": "esencia de vainilla",
+          "um": "lt",
+          "cn": 0.004,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_026",
+          "nombre": "cacao amargo",
+          "um": "kg",
+          "cn": 0.01,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_048",
+          "nombre": "baño reposteria semi",
+          "um": "kg",
+          "cn": 0.2,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_023",
+      "nombre": "macarons de chocolate",
+      "categoria": "pastelería",
+      "rendimiento": 28,
+      "actualizado": "actualizado 16/2/2024",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_028",
+          "nombre": "chocolate cobertura semi amargo",
+          "um": "kg",
+          "cn": 0.2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_029",
+          "nombre": "chocolate cobertura con leche",
+          "um": "kg",
+          "cn": 0.2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_052",
+          "nombre": "miel",
+          "um": "kg",
+          "cn": 0.02,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.125,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_036",
+          "nombre": "azucar impalpable",
+          "um": "kg",
+          "cn": 0.125,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_025",
+          "nombre": "harina de almendras",
+          "um": "kg",
+          "cn": 0.125,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_024",
+      "nombre": "mantecol",
+      "categoria": "pastelería",
+      "rendimiento": 2,
+      "actualizado": "actualizado 16/2/2024",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_044",
+          "nombre": "pasta de mani",
+          "um": "kg",
+          "cn": 0.25,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "um",
+          "cn": 1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_052",
+          "nombre": "miel",
+          "um": "kg",
+          "cn": 0.04,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_040",
+          "nombre": "esencia de vainilla",
+          "um": "lt",
+          "cn": 0.004,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_026",
+          "nombre": "cacao amargo",
+          "um": "kg",
+          "cn": 0.004,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_025",
+      "nombre": "pan dulce",
+      "categoria": "pastelería",
+      "rendimiento": 4,
+      "actualizado": "actualizado 16/2/2024",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.75,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_004",
+          "nombre": "leche",
+          "um": "lt",
+          "cn": 0.23,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_015",
+          "nombre": "levadura",
+          "um": "kg",
+          "cn": 0.045,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "um",
+          "cn": 3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_069",
+          "nombre": "edulcorante",
+          "um": "lt",
+          "cn": 0.005,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_070",
+          "nombre": "esencia panetone",
+          "um": "lt",
+          "cn": 0.005,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.12,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_039",
+          "nombre": "nueces",
+          "um": "kg",
+          "cn": 0.16,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_043",
+          "nombre": "almendras",
+          "um": "kg",
+          "cn": 0.16,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_061",
+          "nombre": "castañas",
+          "um": "kg",
+          "cn": 0.18,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_062",
+          "nombre": "pasas rubias",
+          "um": "kg",
+          "cn": 0.25,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_068",
+          "nombre": "pasas negras",
+          "um": "kg",
+          "cn": 0.25,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_026",
+      "nombre": "budin de limon",
+      "categoria": "pastelería",
+      "rendimiento": 3,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 4,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.25,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_033",
+          "nombre": "polvo de hornear",
+          "um": "kg",
+          "cn": 0.012,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_086",
+          "nombre": "limon",
+          "um": "kg",
+          "cn": 0.2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_054",
+          "nombre": "semilla amapola",
+          "um": "kg",
+          "cn": 0.01,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_036",
+          "nombre": "azucar impalpable",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_027",
+      "nombre": "mini donas horno (2)",
+      "categoria": "pastelería",
+      "rendimiento": 24,
+      "actualizado": "actualizado  16/02/24",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.163,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.118,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "u",
+          "cn": 0.063,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_033",
+          "nombre": "polvo de hornear",
+          "um": "kg",
+          "cn": 0.008,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_004",
+          "nombre": "leche",
+          "um": "kg",
+          "cn": 0.09,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_022",
+          "nombre": "sal",
+          "um": "kg",
+          "cn": 0.001,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "kg",
+          "cn": 1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_040",
+          "nombre": "esencia de vainilla",
+          "um": "kg",
+          "cn": 0.001,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_031",
+          "nombre": "baño alfajores",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_028",
+      "nombre": "donas horno",
+      "categoria": "pastelería",
+      "rendimiento": 24,
+      "actualizado": "actualizado  16/02/24",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 1.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_015",
+          "nombre": "levadura",
+          "um": "u",
+          "cn": 0.06,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_022",
+          "nombre": "sal",
+          "um": "kg",
+          "cn": 0.01,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_004",
+          "nombre": "leche",
+          "um": "kg",
+          "cn": 0.365,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_052",
+          "nombre": "miel",
+          "um": "kg",
+          "cn": 0.01,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "kg",
+          "cn": 4,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_086",
+          "nombre": "limon",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_040",
+          "nombre": "esencia de vainilla",
+          "um": "kg",
+          "cn": 0.005,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_028",
+          "nombre": "chocolate cobertura semi amargo",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_029",
+      "nombre": "libritos",
+      "categoria": "pastelería",
+      "rendimiento": 15,
+      "actualizado": "actualizado  17/02/25",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.5,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.01,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_015",
+          "nombre": "levadura",
+          "um": "u",
+          "cn": 0.013,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_022",
+          "nombre": "sal",
+          "um": "kg",
+          "cn": 0.013,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_017",
+          "nombre": "grasa",
+          "um": "kg",
+          "cn": 0.013,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_018",
+          "nombre": "margarina de hojaldre",
+          "um": "kg",
+          "cn": 0.125,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_030",
+      "nombre": "budin de vainilla",
+      "categoria": "pastelería",
+      "rendimiento": 3,
+      "actualizado": "actualizado 16/02/2024",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 4,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.25,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_033",
+          "nombre": "polvo de hornear",
+          "um": "kg",
+          "cn": 0.012,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_040",
+          "nombre": "esencia de vainilla",
+          "um": "kg",
+          "cn": 0.005,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_039",
+          "nombre": "nueces",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_031",
+      "nombre": "budin de dulce de leche",
+      "categoria": "pastelería",
+      "rendimiento": 2,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 5,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.45,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_037",
+          "nombre": "azucar rubia",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_041",
+          "nombre": "dulce de leche",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_065",
+          "nombre": "vino dulce moscato",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_033",
+          "nombre": "polvo de hornear",
+          "um": "kg",
+          "cn": 0.01,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_040",
+          "nombre": "esencia de vainilla",
+          "um": "kg",
+          "cn": 0.005,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_028",
+          "nombre": "chocolate cobertura semi amargo",
+          "um": "kg",
+          "cn": 0.3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_041",
+          "nombre": "dulce de leche",
+          "um": "kg",
+          "cn": 0.3,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_032",
+      "nombre": "budin carrot cake",
+      "categoria": "pastelería",
+      "rendimiento": 3,
+      "actualizado": "actualizado 17/02/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.24,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.26,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_033",
+          "nombre": "polvo de hornear",
+          "um": "kg",
+          "cn": 0.015,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_040",
+          "nombre": "esencia de vainilla",
+          "um": "kg",
+          "cn": 0.005,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_097",
+          "nombre": "zanahoria",
+          "um": "kg",
+          "cn": 0.2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_053",
+          "nombre": "canela molida",
+          "um": "kg",
+          "cn": 0.005,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_030",
+          "nombre": "chocolate cobertura blanco",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_005",
+          "nombre": "crema",
+          "um": "kg",
+          "cn": 0.05,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_033",
+      "nombre": "budin de maiz y naranja",
+      "categoria": "pastelería",
+      "rendimiento": 5,
+      "actualizado": "actualizado 16/2/2024",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.28,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_057",
+          "nombre": "polenta",
+          "um": "kg",
+          "cn": 0.24,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_004",
+          "nombre": "leche",
+          "um": "kg",
+          "cn": 0.5,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.16,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_088",
+          "nombre": "naranja",
+          "um": "kg",
+          "cn": 0.3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_036",
+          "nombre": "azucar impalpable",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.26,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_033",
+          "nombre": "polvo de hornear",
+          "um": "kg",
+          "cn": 0.015,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_036",
+          "nombre": "azucar impalpable",
+          "um": "kg",
+          "cn": 0.25,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_034",
+      "nombre": "budin marmolado",
+      "categoria": "pastelería",
+      "rendimiento": 12,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 4,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_033",
+          "nombre": "polvo de hornear",
+          "um": "kg",
+          "cn": 0.012,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_028",
+          "nombre": "chocolate cobertura semi amargo",
+          "um": "kg",
+          "cn": 0.08,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_029",
+          "nombre": "chocolate cobertura con leche",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_060",
+          "nombre": "avellanas",
+          "um": "kg",
+          "cn": 0.018,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_063",
+          "nombre": "aceite",
+          "um": "kg",
+          "cn": 0.02,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_035",
+      "nombre": "budin de chocolate",
+      "categoria": "pastelería",
+      "rendimiento": 1,
+      "actualizado": "actualizado 16/02/2024",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 4,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_033",
+          "nombre": "polvo de hornear",
+          "um": "kg",
+          "cn": 0.015,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_028",
+          "nombre": "chocolate cobertura semi amargo",
+          "um": "kg",
+          "cn": 0.2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_029",
+          "nombre": "chocolate cobertura con leche",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_063",
+          "nombre": "aceite",
+          "um": "kg",
+          "cn": 0.02,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_036",
+      "nombre": "cookies chips y nueces",
+      "categoria": "pastelería",
+      "rendimiento": 15,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_038",
+          "nombre": "azucar negra",
+          "um": "kg",
+          "cn": 0.12,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_036",
+          "nombre": "azucar impalpable",
+          "um": "kg",
+          "cn": 0.135,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.27,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_033",
+          "nombre": "polvo de hornear",
+          "um": "kg",
+          "cn": 0.003,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_032",
+          "nombre": "bicarbonato de sodio",
+          "um": "kg",
+          "cn": 0.003,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_053",
+          "nombre": "canela molida",
+          "um": "kg",
+          "cn": 0.003,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_022",
+          "nombre": "sal",
+          "um": "kg",
+          "cn": 0.005,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_039",
+          "nombre": "nueces",
+          "um": "kg",
+          "cn": 0.12,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_028",
+          "nombre": "chocolate cobertura semi amargo",
+          "um": "kg",
+          "cn": 0.05,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_037",
+      "nombre": "cookies chocolate",
+      "categoria": "pastelería",
+      "rendimiento": 12,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.12,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.19,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_038",
+          "nombre": "azucar negra",
+          "um": "kg",
+          "cn": 0.05,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.26,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_052",
+          "nombre": "miel",
+          "um": "kg",
+          "cn": 0.015,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_026",
+          "nombre": "cacao amargo",
+          "um": "kg",
+          "cn": 0.04,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_034",
+          "nombre": "almidon de maiz",
+          "um": "kg",
+          "cn": 0.025,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_032",
+          "nombre": "bicarbonato de sodio",
+          "um": "kg",
+          "cn": 0.005,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_004",
+          "nombre": "leche",
+          "um": "l",
+          "cn": 0.04,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_028",
+          "nombre": "chocolate cobertura semi amargo",
+          "um": "kg",
+          "cn": 0.085,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_038",
+      "nombre": "cookies chocolate brownie",
+      "categoria": "pastelería",
+      "rendimiento": 12,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.097,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_026",
+          "nombre": "cacao amargo",
+          "um": "kg",
+          "cn": 0.014,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_033",
+          "nombre": "polvo de hornear",
+          "um": "kg",
+          "cn": 0.003,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_022",
+          "nombre": "sal",
+          "um": "u",
+          "cn": 0.002,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_027",
+          "nombre": "chocolate cobertura semi amargo 71",
+          "um": "kg",
+          "cn": 0.251,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.058,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "kg",
+          "cn": 2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.097,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_037",
+          "nombre": "azucar rubia",
+          "um": "kg",
+          "cn": 0.097,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_028",
+          "nombre": "chocolate cobertura semi amargo",
+          "um": "l",
+          "cn": 0.082,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_040",
+          "nombre": "esencia de vainilla",
+          "um": "kg",
+          "cn": 0.004,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_039",
+      "nombre": "sablee pistacho",
+      "categoria": "pastelería",
+      "rendimiento": 48,
+      "actualizado": "actualizado 09/11/2026",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.18,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_036",
+          "nombre": "azucar impalpable",
+          "um": "kg",
+          "cn": 0.09,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 0.055,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.25,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_087",
+          "nombre": "pasta de pistacho",
+          "um": "kg",
+          "cn": 0.035,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_050",
+          "nombre": "baño chocolate de pistacho",
+          "um": "kg",
+          "cn": 0.25,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_059",
+          "nombre": "pistacho",
+          "um": "kg",
+          "cn": 0.005,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_039",
+          "nombre": "nueces",
+          "um": "kg",
+          "cn": 0,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_040",
+      "nombre": "sablee de manga",
+      "categoria": "pastelería",
+      "rendimiento": 4,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.18,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_036",
+          "nombre": "azucar impalpable",
+          "um": "kg",
+          "cn": 0.09,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.25,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_040",
+          "nombre": "esencia de vainilla",
+          "um": "kg",
+          "cn": 0.003,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_048",
+          "nombre": "baño reposteria semi",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_043",
+          "nombre": "almendras",
+          "um": "kg",
+          "cn": 0.05,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_039",
+          "nombre": "nueces",
+          "um": "kg",
+          "cn": 0.025,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_041",
+      "nombre": "diamantinas de limon",
+      "categoria": "pastelería",
+      "rendimiento": 60,
+      "actualizado": "actualizacion 05/11/2023",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.28,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_054",
+          "nombre": "semilla amapola",
+          "um": "kg",
+          "cn": 0.02,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.36,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_086",
+          "nombre": "limon",
+          "um": "kg",
+          "cn": 0.12,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.05,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_042",
+      "nombre": "cookies ny chispas",
+      "categoria": "pastelería",
+      "rendimiento": 12,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_081",
+          "nombre": "lentejas de chocolate",
+          "um": "kg",
+          "cn": 0,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.084,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.038,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_037",
+          "nombre": "azucar rubia",
+          "um": "kg",
+          "cn": 0.153,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.229,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_022",
+          "nombre": "sal",
+          "um": "kg",
+          "cn": 0.002,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_033",
+          "nombre": "polvo de hornear",
+          "um": "kg",
+          "cn": 0.005,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_032",
+          "nombre": "bicarbonato de sodio",
+          "um": "kg",
+          "cn": 0.004,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_028",
+          "nombre": "chocolate cobertura semi amargo",
+          "um": "kg",
+          "cn": 0.191,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_043",
+      "nombre": "cookies roclets",
+      "categoria": "pastelería",
+      "rendimiento": 12,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_081",
+          "nombre": "lentejas de chocolate",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.084,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.038,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_037",
+          "nombre": "azucar rubia",
+          "um": "kg",
+          "cn": 0.153,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.229,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_022",
+          "nombre": "sal",
+          "um": "kg",
+          "cn": 0.002,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_033",
+          "nombre": "polvo de hornear",
+          "um": "kg",
+          "cn": 0.005,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_032",
+          "nombre": "bicarbonato de sodio",
+          "um": "kg",
+          "cn": 0.004,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_040",
+          "nombre": "esencia de vainilla",
+          "um": "kg",
+          "cn": 0.002,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_044",
+      "nombre": "cookies oreo al cacao (2)",
+      "categoria": "pastelería",
+      "rendimiento": 15,
+      "actualizado": "actualizado 25/08/2026",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_072",
+          "nombre": "oreo",
+          "um": "kg",
+          "cn": 0.176,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.102,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.231,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.25,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_022",
+          "nombre": "sal",
+          "um": "kg",
+          "cn": 0.003,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_033",
+          "nombre": "polvo de hornear",
+          "um": "kg",
+          "cn": 0.006,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_032",
+          "nombre": "bicarbonato de sodio",
+          "um": "kg",
+          "cn": 0.005,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_026",
+          "nombre": "cacao amargo",
+          "um": "kg",
+          "cn": 0.028,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_045",
+      "nombre": "cookies oreo",
+      "categoria": "pastelería",
+      "rendimiento": 16,
+      "actualizado": "actualizado 03/06/2024",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_072",
+          "nombre": "oreo",
+          "um": "kg",
+          "cn": 0.26,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.084,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.038,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_037",
+          "nombre": "azucar rubia",
+          "um": "kg",
+          "cn": 0.153,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.229,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_022",
+          "nombre": "sal",
+          "um": "kg",
+          "cn": 0.002,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_033",
+          "nombre": "polvo de hornear",
+          "um": "kg",
+          "cn": 0.005,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_032",
+          "nombre": "bicarbonato de sodio",
+          "um": "kg",
+          "cn": 0.004,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_040",
+          "nombre": "esencia de vainilla",
+          "um": "kg",
+          "cn": 0.002,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_046",
+      "nombre": "cookies avellanas",
+      "categoria": "pastelería",
+      "rendimiento": 40,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_060",
+          "nombre": "avellanas",
+          "um": "kg",
+          "cn": 0.13,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.115,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_037",
+          "nombre": "azucar rubia",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.16,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_022",
+          "nombre": "sal",
+          "um": "kg",
+          "cn": 0.002,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_033",
+          "nombre": "polvo de hornear",
+          "um": "kg",
+          "cn": 0.002,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_060",
+          "nombre": "avellanas",
+          "um": "kg",
+          "cn": 0.05,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_047",
+      "nombre": "petit four de queso",
+      "categoria": "pastelería",
+      "rendimiento": 80,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.25,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_008",
+          "nombre": "queso parmesano",
+          "um": "kg",
+          "cn": 0.2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 4,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_005",
+          "nombre": "crema",
+          "um": "kg",
+          "cn": 0.05,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_022",
+          "nombre": "sal",
+          "um": "kg",
+          "cn": 0.005,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.35,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_054",
+          "nombre": "semilla amapola",
+          "um": "kg",
+          "cn": 0.01,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_055",
+          "nombre": "mix semillas",
+          "um": "kg",
+          "cn": 0.01,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_056",
+          "nombre": "aji molido",
+          "um": "kg",
+          "cn": 0.01,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_039",
+          "nombre": "nueces",
+          "um": "kg",
+          "cn": 0.01,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_048",
+      "nombre": "scon clasico ingles",
+      "categoria": "pastelería",
+      "rendimiento": 13,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.4,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_033",
+          "nombre": "polvo de hornear",
+          "um": "kg",
+          "cn": 0.02,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_022",
+          "nombre": "sal",
+          "um": "kg",
+          "cn": 0.01,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.06,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_005",
+          "nombre": "crema",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_010",
+          "nombre": "yogurt natural",
+          "um": "kg",
+          "cn": 0.06,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_008",
+          "nombre": "queso parmesano",
+          "um": "kg",
+          "cn": 0,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_006",
+          "nombre": "queso crema",
+          "um": "kg",
+          "cn": 0,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_014",
+          "nombre": "lomito hierbas",
+          "um": "kg",
+          "cn": 0,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_049",
+      "nombre": "scon mascarpone dulce",
+      "categoria": "pastelería",
+      "rendimiento": 75,
+      "actualizado": "actualizacion 16/02/2024",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.8,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_033",
+          "nombre": "polvo de hornear",
+          "um": "kg",
+          "cn": 0.05,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_032",
+          "nombre": "bicarbonato de sodio",
+          "um": "kg",
+          "cn": 0.007,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_086",
+          "nombre": "limon",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_037",
+          "nombre": "azucar rubia",
+          "um": "kg",
+          "cn": 0.3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.25,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_040",
+          "nombre": "esencia de vainilla",
+          "um": "kg",
+          "cn": 0.001,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_011",
+          "nombre": "queso mascarpone",
+          "um": "kg",
+          "cn": 0.3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_005",
+          "nombre": "crema",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_050",
+      "nombre": "brownies",
+      "categoria": "pastelería",
+      "rendimiento": 12,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 6,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.34,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_027",
+          "nombre": "chocolate cobertura semi amargo 71",
+          "um": "kg",
+          "cn": 0.3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.24,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_039",
+          "nombre": "nueces",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_038",
+          "nombre": "azucar negra",
+          "um": "kg",
+          "cn": 0.14,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_051",
+      "nombre": "muffins arandanos",
+      "categoria": "pastelería",
+      "rendimiento": 12,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.125,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.235,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_004",
+          "nombre": "leche",
+          "um": "kg",
+          "cn": 0.18,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.325,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_033",
+          "nombre": "polvo de hornear",
+          "um": "kg",
+          "cn": 0.015,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_022",
+          "nombre": "sal",
+          "um": "kg",
+          "cn": 0.002,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_090",
+          "nombre": "arandanos congelados",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_052",
+      "nombre": "lemon pie",
+      "categoria": "pastelería",
+      "rendimiento": 16,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_036",
+          "nombre": "azucar impalpable",
+          "um": "kg",
+          "cn": 0.075,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 5,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.17,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_004",
+          "nombre": "leche",
+          "um": "kg",
+          "cn": 0.5,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_086",
+          "nombre": "limon",
+          "um": "kg",
+          "cn": 0.8,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.48,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_034",
+          "nombre": "almidon de maiz",
+          "um": "kg",
+          "cn": 0.06,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_053",
+      "nombre": "tarta valeria",
+      "categoria": "pastelería",
+      "rendimiento": 1,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.134,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_036",
+          "nombre": "azucar impalpable",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.223,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_041",
+          "nombre": "dulce de leche",
+          "um": "kg",
+          "cn": 0.4,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_028",
+          "nombre": "chocolate cobertura semi amargo",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_005",
+          "nombre": "crema",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_054",
+      "nombre": "pasta frolla",
+      "categoria": "pastelería",
+      "rendimiento": 1,
+      "actualizado": "actualizado 15/09/2024",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.12,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.4,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_033",
+          "nombre": "polvo de hornear",
+          "um": "kg",
+          "cn": 0.02,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_086",
+          "nombre": "limon",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_022",
+          "nombre": "sal",
+          "um": "kg",
+          "cn": 0.008,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_098",
+          "nombre": "dulce de membrillo",
+          "um": "kg",
+          "cn": 0.4,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_055",
+      "nombre": "torta de nuez",
+      "categoria": "pastelería",
+      "rendimiento": 1,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_039",
+          "nombre": "nueces",
+          "um": "kg",
+          "cn": 0.125,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.125,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_041",
+          "nombre": "dulce de leche",
+          "um": "kg",
+          "cn": 0.4,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.14,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_048",
+          "nombre": "baño reposteria semi",
+          "um": "kg",
+          "cn": 0.02,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_056",
+      "nombre": "tiramisu",
+      "categoria": "pastelería",
+      "rendimiento": 2,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 6,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_040",
+          "nombre": "esencia de vainilla",
+          "um": "kg",
+          "cn": 0.001,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_036",
+          "nombre": "azucar impalpable",
+          "um": "kg",
+          "cn": 0.05,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "kg",
+          "cn": 5,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_006",
+          "nombre": "queso crema",
+          "um": "kg",
+          "cn": 0.4,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_005",
+          "nombre": "crema",
+          "um": "kg",
+          "cn": 0.35,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_076",
+          "nombre": "gelatina",
+          "um": "kg",
+          "cn": 0.012,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_026",
+          "nombre": "cacao amargo",
+          "um": "kg",
+          "cn": 0.04,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_078",
+          "nombre": "café instantaneo",
+          "um": "kg",
+          "cn": 0.04,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_057",
+      "nombre": "torta brownies",
+      "categoria": "pastelería",
+      "rendimiento": 1,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.17,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_028",
+          "nombre": "chocolate cobertura semi amargo",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.12,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.075,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_041",
+          "nombre": "dulce de leche",
+          "um": "kg",
+          "cn": 0.4,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.14,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_038",
+          "nombre": "azucar negra",
+          "um": "kg",
+          "cn": 0.07,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_058",
+      "nombre": "barras de lemon curd",
+      "categoria": "pastelería",
+      "rendimiento": 28,
+      "actualizado": "actualizacion 17/08/2023",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.14,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.16,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 4,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.14,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_022",
+          "nombre": "sal",
+          "um": "kg",
+          "cn": 0.002,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_040",
+          "nombre": "esencia de vainilla",
+          "um": "kg",
+          "cn": 0.005,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_086",
+          "nombre": "limon",
+          "um": "kg",
+          "cn": 0.5,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 7,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.24,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_076",
+          "nombre": "gelatina",
+          "um": "kg",
+          "cn": 0.01,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.24,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_059",
+      "nombre": "profiteroles",
+      "categoria": "pastelería",
+      "rendimiento": 25,
+      "actualizado": "actualizado 18/04/2023",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_004",
+          "nombre": "leche",
+          "um": "lt",
+          "cn": 0.185,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.185,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.01,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_022",
+          "nombre": "sal",
+          "um": "kg",
+          "cn": 0.005,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 6,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.225,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_004",
+          "nombre": "leche",
+          "um": "lt",
+          "cn": 0.5,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 6,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.125,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_034",
+          "nombre": "almidon de maiz",
+          "um": "kg",
+          "cn": 0.04,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_031",
+          "nombre": "baño alfajores",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_040",
+          "nombre": "esencia de vainilla",
+          "um": "kg",
+          "cn": 0.005,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_060",
+      "nombre": "cheesecake",
+      "categoria": "pastelería",
+      "rendimiento": 2,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_071",
+          "nombre": "galletita lincoln",
+          "um": "kg",
+          "cn": 0.35,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_036",
+          "nombre": "azucar impalpable",
+          "um": "kg",
+          "cn": 0.03,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_074",
+          "nombre": "licor triplesec",
+          "um": "kg",
+          "cn": 0,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_034",
+          "nombre": "almidon de maiz",
+          "um": "kg",
+          "cn": 0.01,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_006",
+          "nombre": "queso crema",
+          "um": "kg",
+          "cn": 0.75,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_005",
+          "nombre": "crema",
+          "um": "kg",
+          "cn": 0.05,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_040",
+          "nombre": "esencia de vainilla",
+          "um": "l",
+          "cn": 0.01,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_093",
+          "nombre": "frutos rojos",
+          "um": "kg",
+          "cn": 0.2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_088",
+          "nombre": "naranja",
+          "um": "kg",
+          "cn": 0,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_061",
+      "nombre": "cheese dulce de leche (2)",
+      "categoria": "pastelería",
+      "rendimiento": 1,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_073",
+          "nombre": "chocolinas",
+          "um": "kg",
+          "cn": 0.2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.05,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_036",
+          "nombre": "azucar impalpable",
+          "um": "kg",
+          "cn": 0.03,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_074",
+          "nombre": "licor triplesec",
+          "um": "kg",
+          "cn": 0.03,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_041",
+          "nombre": "dulce de leche",
+          "um": "kg",
+          "cn": 0.45,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_028",
+          "nombre": "chocolate cobertura semi amargo",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_034",
+          "nombre": "almidon de maiz",
+          "um": "kg",
+          "cn": 0.015,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "kg",
+          "cn": 3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_006",
+          "nombre": "queso crema",
+          "um": "kg",
+          "cn": 0.6,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_062",
+      "nombre": "cuadradito cheese d de leche",
+      "categoria": "pastelería",
+      "rendimiento": 28,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_073",
+          "nombre": "chocolinas",
+          "um": "kg",
+          "cn": 0.35,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_036",
+          "nombre": "azucar impalpable",
+          "um": "kg",
+          "cn": 0.03,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_074",
+          "nombre": "licor triplesec",
+          "um": "kg",
+          "cn": 0.03,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_041",
+          "nombre": "dulce de leche",
+          "um": "kg",
+          "cn": 0.6,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_028",
+          "nombre": "chocolate cobertura semi amargo",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_034",
+          "nombre": "almidon de maiz",
+          "um": "kg",
+          "cn": 0.02,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "kg",
+          "cn": 4,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_006",
+          "nombre": "queso crema",
+          "um": "kg",
+          "cn": 0.8,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_063",
+      "nombre": "brownies (bocaditos)",
+      "categoria": "pastelería",
+      "rendimiento": 46,
+      "actualizado": "actualizado 18/03/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 6,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.34,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_027",
+          "nombre": "chocolate cobertura semi amargo 71",
+          "um": "kg",
+          "cn": 0.3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.24,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_041",
+          "nombre": "dulce de leche",
+          "um": "kg",
+          "cn": 0.95,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.14,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_038",
+          "nombre": "azucar negra",
+          "um": "kg",
+          "cn": 0.14,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_064",
+      "nombre": "key lime pie",
+      "categoria": "pastelería",
+      "rendimiento": 28,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_071",
+          "nombre": "galletita lincoln",
+          "um": "kg",
+          "cn": 0.35,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_036",
+          "nombre": "azucar impalpable",
+          "um": "kg",
+          "cn": 0.04,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_074",
+          "nombre": "licor triplesec",
+          "um": "lt",
+          "cn": 0.03,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 5,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_019",
+          "nombre": "leche condensada",
+          "um": "kg",
+          "cn": 0.6,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_086",
+          "nombre": "limon",
+          "um": "kg",
+          "cn": 0.25,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_099",
+          "nombre": "lima",
+          "um": "kg",
+          "cn": 0.4,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_005",
+          "nombre": "crema",
+          "um": "kg",
+          "cn": 0.14,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_036",
+          "nombre": "azucar impalpable",
+          "um": "kg",
+          "cn": 0.028,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_065",
+      "nombre": "crumble de manzana",
+      "categoria": "pastelería",
+      "rendimiento": 28,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_036",
+          "nombre": "azucar impalpable",
+          "um": "kg",
+          "cn": 0.075,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.17,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_085",
+          "nombre": "manzana verde",
+          "um": "kg",
+          "cn": 1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_092",
+          "nombre": "mermelada de damascos",
+          "um": "kg",
+          "cn": 0.05,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.03,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_086",
+          "nombre": "limon",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_053",
+          "nombre": "canela molida",
+          "um": "kg",
+          "cn": 0.002,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.25,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_022",
+          "nombre": "sal",
+          "um": "kg",
+          "cn": 0.005,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_066",
+      "nombre": "shots",
+      "categoria": "pastelería",
+      "rendimiento": 12,
+      "actualizado": "",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_086",
+          "nombre": "limon",
+          "um": "kg",
+          "cn": 0.5,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "kg",
+          "cn": 7,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.24,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.24,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_071",
+          "nombre": "galletita lincoln",
+          "um": "kg",
+          "cn": 0.25,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_067",
+      "nombre": "torta mousse de chocolate",
+      "categoria": "pastelería",
+      "rendimiento": 1,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 4,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.08,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.06,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_026",
+          "nombre": "cacao amargo",
+          "um": "kg",
+          "cn": 0.02,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_052",
+          "nombre": "miel",
+          "um": "kg",
+          "cn": 0.03,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 7,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_076",
+          "nombre": "gelatina",
+          "um": "kg",
+          "cn": 0.018,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_028",
+          "nombre": "chocolate cobertura semi amargo",
+          "um": "kg",
+          "cn": 0.3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_005",
+          "nombre": "crema",
+          "um": "kg",
+          "cn": 0.5,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_048",
+          "nombre": "baño reposteria semi",
+          "um": "kg",
+          "cn": 0.05,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_068",
+      "nombre": "torta mousse 2 chocolates",
+      "categoria": "pastelería",
+      "rendimiento": 1,
+      "actualizado": "actualizado 03/06/2024",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 4,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.08,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.06,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_026",
+          "nombre": "cacao amargo",
+          "um": "kg",
+          "cn": 0.02,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_052",
+          "nombre": "miel",
+          "um": "kg",
+          "cn": 0.03,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 7,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_076",
+          "nombre": "gelatina",
+          "um": "kg",
+          "cn": 0.018,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_028",
+          "nombre": "chocolate cobertura semi amargo",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_005",
+          "nombre": "crema",
+          "um": "kg",
+          "cn": 0.5,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_048",
+          "nombre": "baño reposteria semi",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_029",
+          "nombre": "chocolate cobertura con leche",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_069",
+      "nombre": "gateau argentina",
+      "categoria": "pastelería",
+      "rendimiento": 1,
+      "actualizado": "actualizado 18/03/2024",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 4,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.05,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_036",
+          "nombre": "azucar impalpable",
+          "um": "kg",
+          "cn": 0.125,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_051",
+          "nombre": "coco rayado",
+          "um": "kg",
+          "cn": 0.08,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_025",
+          "nombre": "harina de almendras",
+          "um": "kg",
+          "cn": 0.025,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.025,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.09,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_042",
+          "nombre": "dulce de leche heladero",
+          "um": "kg",
+          "cn": 0.01,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_041",
+          "nombre": "dulce de leche",
+          "um": "kg",
+          "cn": 0.17,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_005",
+          "nombre": "crema",
+          "um": "kg",
+          "cn": 0.3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_048",
+          "nombre": "baño reposteria semi",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_076",
+          "nombre": "gelatina",
+          "um": "kg",
+          "cn": 0.014,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_070",
+      "nombre": "torta mousse choco y frutilla",
+      "categoria": "pastelería",
+      "rendimiento": 2,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 4,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.08,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.06,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_026",
+          "nombre": "cacao amargo",
+          "um": "kg",
+          "cn": 0.02,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_052",
+          "nombre": "miel",
+          "um": "kg",
+          "cn": 0.03,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 7,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_076",
+          "nombre": "gelatina",
+          "um": "kg",
+          "cn": 0.018,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_030",
+          "nombre": "chocolate cobertura blanco",
+          "um": "kg",
+          "cn": 0.3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_005",
+          "nombre": "crema",
+          "um": "kg",
+          "cn": 0.5,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_082",
+          "nombre": "frutilla",
+          "um": "kg",
+          "cn": 0.25,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_086",
+          "nombre": "limon",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_005",
+          "nombre": "crema",
+          "um": "kg",
+          "cn": 0.25,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_076",
+          "nombre": "gelatina",
+          "um": "kg",
+          "cn": 0.007,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.16,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_048",
+          "nombre": "baño reposteria semi",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_071",
+      "nombre": "mousse frut roj y choco blanco",
+      "categoria": "pastelería",
+      "rendimiento": 1,
+      "actualizado": "actualizado 03/06/2024",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "u",
+          "cn": 0.075,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_028",
+          "nombre": "chocolate cobertura semi amargo",
+          "um": "kg",
+          "cn": 0.115,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "kg",
+          "cn": 3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.06,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.12,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_093",
+          "nombre": "frutos rojos",
+          "um": "kg",
+          "cn": 0.2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_005",
+          "nombre": "crema",
+          "um": "kg",
+          "cn": 0.17,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_076",
+          "nombre": "gelatina",
+          "um": "kg",
+          "cn": 0.006,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.07,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_030",
+          "nombre": "chocolate cobertura blanco",
+          "um": "kg",
+          "cn": 0.17,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_005",
+          "nombre": "crema",
+          "um": "kg",
+          "cn": 0.23,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_076",
+          "nombre": "gelatina",
+          "um": "kg",
+          "cn": 0.005,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_005",
+          "nombre": "crema",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.015,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_072",
+      "nombre": "torta mousse choco y frambuesa",
+      "categoria": "pastelería",
+      "rendimiento": 1,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 4,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.08,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.06,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_026",
+          "nombre": "cacao amargo",
+          "um": "kg",
+          "cn": 0.02,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_052",
+          "nombre": "miel",
+          "um": "kg",
+          "cn": 0.03,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 4,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.155,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_076",
+          "nombre": "gelatina",
+          "um": "kg",
+          "cn": 0.013,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_028",
+          "nombre": "chocolate cobertura semi amargo",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_005",
+          "nombre": "crema",
+          "um": "kg",
+          "cn": 0.375,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_083",
+          "nombre": "frambuesa",
+          "um": "kg",
+          "cn": 0.125,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_086",
+          "nombre": "limon",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_028",
+          "nombre": "chocolate cobertura semi amargo",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_073",
+      "nombre": "torta mousse frutilla",
+      "categoria": "pastelería",
+      "rendimiento": 10,
+      "actualizado": "actualizado 03/06/2024",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 4,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.08,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.06,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_052",
+          "nombre": "miel",
+          "um": "kg",
+          "cn": 0.03,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.16,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_082",
+          "nombre": "frutilla",
+          "um": "kg",
+          "cn": 0.25,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_005",
+          "nombre": "crema",
+          "um": "kg",
+          "cn": 0.25,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_076",
+          "nombre": "gelatina",
+          "um": "kg",
+          "cn": 0.007,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_086",
+          "nombre": "limon",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_082",
+          "nombre": "frutilla",
+          "um": "kg",
+          "cn": 0.2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_048",
+          "nombre": "baño reposteria semi",
+          "um": "kg",
+          "cn": 0.05,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_074",
+      "nombre": "torta charlotte frutilla",
+      "categoria": "pastelería",
+      "rendimiento": 1,
+      "actualizado": "actualizado 03/06/2024",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 6,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_040",
+          "nombre": "esencia de vainilla",
+          "um": "kg",
+          "cn": 0.005,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.16,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_082",
+          "nombre": "frutilla",
+          "um": "kg",
+          "cn": 0.25,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_005",
+          "nombre": "crema",
+          "um": "kg",
+          "cn": 0.25,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_076",
+          "nombre": "gelatina",
+          "um": "kg",
+          "cn": 0.007,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_086",
+          "nombre": "limon",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_082",
+          "nombre": "frutilla",
+          "um": "kg",
+          "cn": 0.2,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_075",
+      "nombre": "red velvet",
+      "categoria": "pastelería",
+      "rendimiento": 1,
+      "actualizado": "2026-12-29",
+      "multiplicador": 3,
+      "packaging": 1720,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.38,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_033",
+          "nombre": "polvo de hornear",
+          "um": "kg",
+          "cn": 0.02,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_022",
+          "nombre": "sal",
+          "um": "kg",
+          "cn": 0.003,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_026",
+          "nombre": "cacao amargo",
+          "um": "kg",
+          "cn": 0.015,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.17,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.45,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_004",
+          "nombre": "leche",
+          "um": "lt",
+          "cn": 0.34,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_086",
+          "nombre": "limon",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_032",
+          "nombre": "bicarbonato de sodio",
+          "um": "kg",
+          "cn": 0.01,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_020",
+          "nombre": "vinagre",
+          "um": "lt",
+          "cn": 0.01,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_006",
+          "nombre": "queso crema",
+          "um": "kg",
+          "cn": 0.334,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.147,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_036",
+          "nombre": "azucar impalpable",
+          "um": "kg",
+          "cn": 0.147,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_076",
+      "nombre": "matilda isabel vermal (4)",
+      "categoria": "pastelería",
+      "rendimiento": 1,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_036",
+          "nombre": "azucar impalpable",
+          "um": "kg",
+          "cn": 0.3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_026",
+          "nombre": "cacao amargo",
+          "um": "kg",
+          "cn": 0.06,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_032",
+          "nombre": "bicarbonato de sodio",
+          "um": "u",
+          "cn": 0.01,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_022",
+          "nombre": "sal",
+          "um": "kg",
+          "cn": 0.005,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_078",
+          "nombre": "café instantaneo",
+          "um": "kg",
+          "cn": 0.01,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_004",
+          "nombre": "leche",
+          "um": "kg",
+          "cn": 0.12,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.12,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "kg",
+          "cn": 2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_032",
+          "nombre": "bicarbonato de sodio",
+          "um": "kg",
+          "cn": 0,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_058",
+          "nombre": "glucosa",
+          "um": "kg",
+          "cn": 0.06,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_028",
+          "nombre": "chocolate cobertura semi amargo",
+          "um": "kg",
+          "cn": 0.25,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.09,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_005",
+          "nombre": "crema",
+          "um": "kg",
+          "cn": 0.3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_022",
+          "nombre": "sal",
+          "um": "kg",
+          "cn": 0.002,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_077",
+      "nombre": "matilda isabel vermal grde (2)",
+      "categoria": "pastelería",
+      "rendimiento": 1,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_036",
+          "nombre": "azucar impalpable",
+          "um": "kg",
+          "cn": 0.45,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_026",
+          "nombre": "cacao amargo",
+          "um": "kg",
+          "cn": 0.09,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_032",
+          "nombre": "bicarbonato de sodio",
+          "um": "u",
+          "cn": 0.015,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_022",
+          "nombre": "sal",
+          "um": "kg",
+          "cn": 0.01,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_078",
+          "nombre": "café instantaneo",
+          "um": "kg",
+          "cn": 0.015,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_004",
+          "nombre": "leche",
+          "um": "kg",
+          "cn": 0.18,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.18,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "kg",
+          "cn": 3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_032",
+          "nombre": "bicarbonato de sodio",
+          "um": "kg",
+          "cn": 0,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_058",
+          "nombre": "glucosa",
+          "um": "kg",
+          "cn": 0.06,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_028",
+          "nombre": "chocolate cobertura semi amargo",
+          "um": "kg",
+          "cn": 0.25,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.09,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_005",
+          "nombre": "crema",
+          "um": "kg",
+          "cn": 0.3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_022",
+          "nombre": "sal",
+          "um": "kg",
+          "cn": 0.002,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_078",
+      "nombre": "devils cake",
+      "categoria": "pastelería",
+      "rendimiento": 30,
+      "actualizado": "actualizado 24/05/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.33,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.4,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_040",
+          "nombre": "esencia de vainilla",
+          "um": "kg",
+          "cn": 0.01,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 4,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_026",
+          "nombre": "cacao amargo",
+          "um": "kg",
+          "cn": 0.08,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_005",
+          "nombre": "crema",
+          "um": "kg",
+          "cn": 0.18,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_086",
+          "nombre": "limon",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.38,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_033",
+          "nombre": "polvo de hornear",
+          "um": "kg",
+          "cn": 0,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_032",
+          "nombre": "bicarbonato de sodio",
+          "um": "kg",
+          "cn": 0.005,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_058",
+          "nombre": "glucosa",
+          "um": "kg",
+          "cn": 0.06,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_028",
+          "nombre": "chocolate cobertura semi amargo",
+          "um": "kg",
+          "cn": 0.25,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.09,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_005",
+          "nombre": "crema",
+          "um": "kg",
+          "cn": 0.3,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_022",
+          "nombre": "sal",
+          "um": "kg",
+          "cn": 0.002,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_079",
+      "nombre": "tarta de frutillas",
+      "categoria": "pastelería",
+      "rendimiento": 1,
+      "actualizado": "actualizado 17/02/2025",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_003",
+          "nombre": "manteca",
+          "um": "kg",
+          "cn": 0.15,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_036",
+          "nombre": "azucar impalpable",
+          "um": "kg",
+          "cn": 0.075,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_024",
+          "nombre": "harina 0000",
+          "um": "kg",
+          "cn": 0.17,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_004",
+          "nombre": "leche",
+          "um": "l",
+          "cn": 0.33,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_035",
+          "nombre": "azucar",
+          "um": "kg",
+          "cn": 0.08,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_007",
+          "nombre": "huevo",
+          "um": "u",
+          "cn": 4,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_034",
+          "nombre": "almidon de maiz",
+          "um": "kg",
+          "cn": 0.025,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_082",
+          "nombre": "frutilla",
+          "um": "kg",
+          "cn": 0.4,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    },
+    {
+      "id": "rec_080",
+      "nombre": "roquitas",
+      "categoria": "pastelería",
+      "rendimiento": 35,
+      "actualizado": "",
+      "multiplicador": 3,
+      "packaging": 0,
+      "notas": "",
+      "ingredientes": [
+        {
+          "insumoId": "ins_028",
+          "nombre": "chocolate cobertura semi amargo",
+          "um": "kg",
+          "cn": 0.2,
+          "pctDesperdicio": 0
+        },
+        {
+          "insumoId": "ins_128",
+          "nombre": "copos de arroz",
+          "um": "kg",
+          "cn": 0.1,
+          "pctDesperdicio": 0
+        }
+      ],
+      "packagingItems": []
+    }
+  ]
+}
